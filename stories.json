@@ -1,276 +1,276 @@
 {
-  "fetched_at": "2026-11-29T13:03:58.928374",
+  "fetched_at": "2026-11-30T15:01:50.209924",
   "count": 30,
   "stories": [
     {
-      "id": 50686688,
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "score": 136,
-      "by": "bloopernova",
-      "comments": 47,
-      "time": "2026-11-29 10:46"
+      "id": 50699217,
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "url": "https://weights-as-code.pages.dev/",
+      "score": 174,
+      "by": "umjunsik132",
+      "comments": 39,
+      "time": "2026-11-30 13:00"
     },
     {
-      "id": 50685643,
-      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-      "url": "https://arxiv.org/abs/2609.37693",
-      "score": 130,
-      "by": "peter_d_sherman",
-      "comments": 41,
-      "time": "2026-11-29 06:58"
-    },
-    {
-      "id": 50684400,
-      "title": "Attention Kmart shoppers \u2013 music played over the store PA",
-      "url": "https://www.attentionshoppers.net/",
-      "score": 347,
-      "by": "ChrisArchitect",
-      "comments": 91,
-      "time": "2026-11-29 02:24"
-    },
-    {
-      "id": 50686093,
-      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-      "score": 217,
-      "by": "Alien1Being",
-      "comments": 136,
-      "time": "2026-11-29 08:41"
-    },
-    {
-      "id": 50686078,
-      "title": "Get a Cable Modem Go to Jail (1999)",
-      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-      "score": 55,
-      "by": "romania1",
-      "comments": 13,
-      "time": "2026-11-29 08:37"
-    },
-    {
-      "id": 50652028,
-      "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
-      "url": "https://akkartik.name/post/straumli",
-      "score": 32,
-      "by": "akkartik",
-      "comments": 5,
-      "time": "2026-11-26 06:08"
-    },
-    {
-      "id": 50629853,
-      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
-      "score": 84,
-      "by": "speckx",
-      "comments": 53,
-      "time": "2026-11-24 15:43"
-    },
-    {
-      "id": 50683972,
-      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-      "score": 175,
-      "by": "xadz",
-      "comments": 78,
-      "time": "2026-11-29 01:14"
-    },
-    {
-      "id": 50686603,
-      "title": "Domes",
-      "url": "https://www.shelterpub.com/domes",
-      "score": 13,
-      "by": "tosh",
-      "comments": 3,
-      "time": "2026-11-29 10:27"
-    },
-    {
-      "id": 50682659,
-      "title": "PocketBase has moved off GitHub",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "score": 354,
-      "by": "p2detar",
-      "comments": 164,
-      "time": "2026-11-28 22:12"
-    },
-    {
-      "id": 50641990,
-      "title": "Optimizing Rustc's next trait solver",
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "score": 161,
-      "by": "g0xA52A2A",
-      "comments": 16,
-      "time": "2026-11-25 13:23"
-    },
-    {
-      "id": 50681616,
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "score": 492,
-      "by": "eiiot",
-      "comments": 150,
-      "time": "2026-11-28 20:19"
-    },
-    {
-      "id": 50681509,
-      "title": "Gmail \"Send as\" ends January 2027",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "score": 483,
-      "by": "tombakerbuilds",
-      "comments": 266,
-      "time": "2026-11-28 20:07"
-    },
-    {
-      "id": 50685334,
-      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-      "score": 65,
-      "by": "xenophonf",
+      "id": 50698834,
+      "title": "Roc version 0.1.0, eight years in the making",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "score": 150,
+      "by": "DrDeadCrash",
       "comments": 22,
-      "time": "2026-11-29 05:43"
+      "time": "2026-11-30 12:15"
     },
     {
-      "id": 50655792,
-      "title": "How the Graphs Get Made",
-      "url": "https://www.graphsaboutreligion.com/p/how-the-graphs-get-made",
-      "score": 6,
-      "by": "zdw",
-      "comments": 0,
-      "time": "2026-11-26 14:37"
+      "id": 50698797,
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "score": 435,
+      "by": "nvmdbljstm",
+      "comments": 146,
+      "time": "2026-11-30 12:09"
     },
     {
-      "id": 50678901,
-      "title": "Silently degrading the model's capabilities is sabotage",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-      "score": 905,
-      "by": "tosh",
-      "comments": 355,
-      "time": "2026-11-28 15:55"
+      "id": 50699057,
+      "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+      "score": 58,
+      "by": "Eamarvac",
+      "comments": 10,
+      "time": "2026-11-30 12:41"
     },
     {
-      "id": 50676723,
-      "title": "Audible removes download option for purchased audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "score": 1380,
-      "by": "DeepLogin",
-      "comments": 516,
-      "time": "2026-11-28 11:51"
+      "id": 50698903,
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "score": 200,
+      "by": "rreyes1979",
+      "comments": 170,
+      "time": "2026-11-30 12:24"
     },
     {
-      "id": 50679708,
-      "title": "Computer Disease (2020)",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "score": 248,
-      "by": "jvanderbot",
-      "comments": 99,
-      "time": "2026-11-28 17:12"
+      "id": 50697631,
+      "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+      "url": "#",
+      "score": 551,
+      "by": "spichakovda",
+      "comments": 176,
+      "time": "2026-11-30 09:28"
     },
     {
-      "id": 50685105,
-      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-      "url": "https://github.com/petabyt/clanker-rkqemu",
-      "score": 44,
-      "by": "petabyt",
-      "comments": 17,
-      "time": "2026-11-29 04:52"
+      "id": 50698780,
+      "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+      "url": "https://github.com/0xSufi/fieldforge",
+      "score": 27,
+      "by": "binyu",
+      "comments": 3,
+      "time": "2026-11-30 12:05"
     },
     {
-      "id": 50644839,
-      "title": "The Engineering of Smartphone Cameras",
-      "url": "https://www.pencilofrays.com/smartphone-lens/",
-      "score": 56,
-      "by": "nbernard",
-      "comments": 25,
-      "time": "2026-11-25 17:20"
+      "id": 50681949,
+      "title": "Zen of Palm (2003) [pdf]",
+      "url": "https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf",
+      "score": 42,
+      "by": "firloop",
+      "comments": 4,
+      "time": "2026-11-28 20:57"
     },
     {
-      "id": 50646798,
-      "title": "Guitar Hero, but for Hand Bells",
-      "url": "https://dingdonghero.com",
-      "score": 49,
-      "by": "devbytes",
-      "comments": 8,
-      "time": "2026-11-25 20:05"
+      "id": 50695539,
+      "title": "Sudoku's Hidden Rule",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "score": 351,
+      "by": "multifasciatus",
+      "comments": 166,
+      "time": "2026-11-30 03:49"
     },
     {
-      "id": 50682381,
-      "title": "The importance of understanding what the fuck is going on",
-      "url": "https://blog.jsbarretto.com/post/understanding",
-      "score": 456,
-      "by": "notfried",
-      "comments": 320,
-      "time": "2026-11-28 21:41"
+      "id": 50699325,
+      "title": "Ready Soldier One: Video Game Incentives and Law of Armed Conflict Compliance",
+      "url": "https://lieber.westpoint.edu/ready-soldier-one-video-game-incentives-law-armed-conflict-compliance/",
+      "score": 11,
+      "by": "mofosyne",
+      "comments": 4,
+      "time": "2026-11-30 13:09"
     },
     {
-      "id": 50684792,
-      "title": "Hacker Laws",
-      "url": "https://github.com/dwmkerr/hacker-laws",
-      "score": 68,
-      "by": "Olshansky",
+      "id": 50676130,
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "score": 157,
+      "by": "fanf2",
+      "comments": 60,
+      "time": "2026-11-28 09:42"
+    },
+    {
+      "id": 50693569,
+      "title": "Post-quantum encryption adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "score": 362,
+      "by": "mfiguiere",
+      "comments": 187,
+      "time": "2026-11-29 23:31"
+    },
+    {
+      "id": 50693649,
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "score": 442,
+      "by": "nhatcher",
+      "comments": 164,
+      "time": "2026-11-29 23:39"
+    },
+    {
+      "id": 50673685,
+      "title": "Universal 3D nanoscale assembly with DNA polycubes",
+      "url": "https://www.science.org/doi/10.1126/scirobotics.aeh7974",
+      "score": 35,
+      "by": "OneManHorde",
+      "comments": 5,
+      "time": "2026-11-28 02:02"
+    },
+    {
+      "id": 50699102,
+      "title": "Letter to a Junior Technical Writer",
+      "url": "https://passo.uno/letter-to-a-junior-tech-writer/",
+      "score": 14,
+      "by": "eigenBasis",
+      "comments": 3,
+      "time": "2026-11-30 12:48"
+    },
+    {
+      "id": 50689816,
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "score": 481,
+      "by": "madflojo",
+      "comments": 132,
+      "time": "2026-11-29 17:02"
+    },
+    {
+      "id": 50693617,
+      "title": "Self-hosted software development factory",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "score": 262,
+      "by": "ingve",
+      "comments": 122,
+      "time": "2026-11-29 23:36"
+    },
+    {
+      "id": 50699285,
+      "title": "Show HN: gh-stats \u2013 one self-hostable SVG card for a GitHub profile README",
+      "url": "https://gh-stats.com/",
+      "score": 19,
+      "by": "s_manor",
+      "comments": 6,
+      "time": "2026-11-30 13:05"
+    },
+    {
+      "id": 50670668,
+      "title": "Cloth Simulation with XBPD",
+      "url": "https://ricar.do/2026/11/26/cloth-sim.html",
+      "score": 33,
+      "by": "ricardobeat",
       "comments": 9,
-      "time": "2026-11-29 03:42"
+      "time": "2026-11-27 19:21"
     },
     {
-      "id": 50636799,
-      "title": "The Rise of Low Precision Floating Point",
-      "url": "https://arxiv.org/abs/2611.00301",
-      "score": 48,
+      "id": 50695689,
+      "title": "Emulator for Symbolics XL-1200 Lisp machine",
+      "url": "https://unya.github.io/xl1200-emu/",
+      "score": 71,
+      "by": "p_l",
+      "comments": 8,
+      "time": "2026-11-30 04:17"
+    },
+    {
+      "id": 50699391,
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "score": 5,
+      "by": "josefinaspidlen",
+      "comments": 0,
+      "time": "2026-11-30 13:15"
+    },
+    {
+      "id": 50699367,
+      "title": "Show HN: Symphony \u2013 sandboxed coding agents you manage like tickets",
+      "url": "https://symphony.stavros.io",
+      "score": 9,
+      "by": "stavros",
+      "comments": 3,
+      "time": "2026-11-30 13:12"
+    },
+    {
+      "id": 50690043,
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "score": 281,
+      "by": "basilgohar",
+      "comments": 152,
+      "time": "2026-11-29 17:26"
+    },
+    {
+      "id": 50693623,
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "score": 126,
+      "by": "hackthemack",
+      "comments": 43,
+      "time": "2026-11-29 23:36"
+    },
+    {
+      "id": 50693315,
+      "title": "Banned from Google?",
+      "url": "https://bannedfromgoogle.com/",
+      "score": 768,
+      "by": "ondas",
+      "comments": 347,
+      "time": "2026-11-29 23:02"
+    },
+    {
+      "id": 50689903,
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "score": 244,
+      "by": "hvp1621",
+      "comments": 75,
+      "time": "2026-11-29 17:12"
+    },
+    {
+      "id": 50675526,
+      "title": "So, how fast is numerical computation in Lean?",
+      "url": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/",
+      "score": 49,
       "by": "matt_d",
-      "comments": 17,
-      "time": "2026-11-25 00:17"
+      "comments": 3,
+      "time": "2026-11-28 07:28"
     },
     {
-      "id": 50683565,
-      "title": "Lua as a Query Language",
-      "url": "https://remy.wang/blog/lua-ql.html",
-      "score": 87,
-      "by": "remywang",
-      "comments": 18,
-      "time": "2026-11-29 00:09"
+      "id": 50693701,
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "score": 346,
+      "by": "illidan1000",
+      "comments": 303,
+      "time": "2026-11-29 23:42"
     },
     {
-      "id": 50651289,
-      "title": "Doug Lea's Malloc",
-      "url": "https://gee.cs.oswego.edu/dl/html/malloc.html",
+      "id": 50691466,
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "score": 553,
+      "by": "bifftastic",
+      "comments": 469,
+      "time": "2026-11-29 19:54"
+    },
+    {
+      "id": 50673375,
+      "title": "Historic Great Lakes Bulker Departs for Boneyard",
+      "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
       "score": 45,
-      "by": "grep_it",
-      "comments": 23,
-      "time": "2026-11-26 04:07"
-    },
-    {
-      "id": 50658063,
-      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
-      "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-      "score": 120,
-      "by": "rgoomar",
-      "comments": 38,
-      "time": "2026-11-26 18:25"
-    },
-    {
-      "id": 50637487,
-      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
-      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
-      "score": 120,
-      "by": "zdw",
-      "comments": 42,
-      "time": "2026-11-25 02:06"
-    },
-    {
-      "id": 50659844,
-      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
-      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
-      "score": 63,
-      "by": "dverlaeckt80",
-      "comments": 16,
-      "time": "2026-11-26 21:08"
-    },
-    {
-      "id": 50642567,
-      "title": "Tilapia are multi-jawed monsters",
-      "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
-      "score": 99,
-      "by": "surprisetalk",
-      "comments": 32,
-      "time": "2026-11-25 14:20"
+      "by": "hermitdev",
+      "comments": 17,
+      "time": "2026-11-28 01:08"
     }
   ]
 }
