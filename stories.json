@@ -1,276 +1,276 @@
 {
-  "fetched_at": "2026-12-05T13:04:55.168160",
+  "fetched_at": "2026-12-06T13:01:12.942618",
   "count": 30,
   "stories": [
     {
-      "id": 50772169,
-      "title": "Attention Costs $100k",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
-      "score": 279,
-      "by": "tornikeo",
-      "comments": 119,
-      "time": "2026-12-05 10:41"
-    },
-    {
-      "id": 50770970,
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "score": 371,
-      "by": "DeepLogin",
-      "comments": 144,
-      "time": "2026-12-05 06:44"
-    },
-    {
-      "id": 50771319,
-      "title": "California to require businesses to provide customers with human support",
-      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-      "score": 159,
-      "by": "DeepLogin",
-      "comments": 82,
-      "time": "2026-12-05 08:00"
-    },
-    {
-      "id": 50768834,
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
-      "score": 664,
-      "by": "maplet",
-      "comments": 326,
-      "time": "2026-12-05 00:32"
-    },
-    {
-      "id": 50770393,
-      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-      "url": "https://bspicesim.com/",
-      "score": 151,
-      "by": "zdw",
-      "comments": 40,
-      "time": "2026-12-05 04:52"
-    },
-    {
-      "id": 50770294,
-      "title": "What broke when I enabled PQC for Git and SSH",
-      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-      "score": 145,
-      "by": "tukHelix",
-      "comments": 57,
-      "time": "2026-12-05 04:34"
-    },
-    {
-      "id": 50772179,
-      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
-      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
-      "score": 91,
-      "by": "siguiriya",
-      "comments": 34,
-      "time": "2026-12-05 10:43"
-    },
-    {
-      "id": 50762585,
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
-      "score": 925,
-      "by": "cbeuw",
-      "comments": 631,
-      "time": "2026-12-04 16:00"
-    },
-    {
-      "id": 50770896,
-      "title": "NSA, NIST, and post-quantum cryptography",
-      "url": "https://blog.cr.yp.to/20220805-nsa.html",
-      "score": 129,
-      "by": "frostbyte64",
-      "comments": 17,
-      "time": "2026-12-05 06:29"
-    },
-    {
-      "id": 50770612,
-      "title": "FreeHand",
-      "url": "https://microsoft.github.io/FreeHand/",
-      "score": 112,
-      "by": "jhack",
+      "id": 50781297,
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "score": 246,
+      "by": "weeha",
       "comments": 53,
-      "time": "2026-12-05 05:29"
+      "time": "2026-12-06 05:37"
     },
     {
-      "id": 50723145,
-      "title": "Making cement in seconds just needs a big microwave",
-      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
-      "score": 48,
-      "by": "amooe",
-      "comments": 23,
-      "time": "2026-12-02 00:13"
+      "id": 50781892,
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "score": 150,
+      "by": "lucamark",
+      "comments": 70,
+      "time": "2026-12-06 07:53"
     },
     {
-      "id": 50769052,
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "url": "https://andonlabs.com/evals/mmm-bench",
-      "score": 170,
-      "by": "lukaspetersson",
-      "comments": 102,
-      "time": "2026-12-05 01:02"
+      "id": 50780836,
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "score": 278,
+      "by": "gmays",
+      "comments": 86,
+      "time": "2026-12-06 04:03"
     },
     {
-      "id": 50762368,
-      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "url": "https://cleanyour.tv",
-      "score": 548,
-      "by": "kls0e",
-      "comments": 182,
-      "time": "2026-12-04 15:44"
+      "id": 50775641,
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "score": 1148,
+      "by": "aghuang",
+      "comments": 759,
+      "time": "2026-12-05 17:22"
     },
     {
-      "id": 50767789,
-      "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "score": 295,
-      "by": "lumpa",
-      "comments": 110,
-      "time": "2026-12-04 22:28"
+      "id": 50781605,
+      "title": "Minisign 2 Is Here",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "score": 107,
+      "by": "chmaynard",
+      "comments": 12,
+      "time": "2026-12-06 06:49"
     },
     {
-      "id": 50732322,
-      "title": "Counting large numbers of events in small floating point registers",
-      "url": "https://dotat.at/@/2026-12-02-approx-count.html",
-      "score": 4,
-      "by": "todsacerdoti",
-      "comments": 0,
-      "time": "2026-12-02 17:24"
+      "id": 50728683,
+      "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+      "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
+      "score": 62,
+      "by": "tsaki",
+      "comments": 4,
+      "time": "2026-12-02 13:18"
     },
     {
-      "id": 50764235,
-      "title": "Into which trinitarian heresy hath ye fallen?",
-      "url": "https://blesswrong.com",
-      "score": 516,
-      "by": "rachelshu",
-      "comments": 371,
-      "time": "2026-12-04 17:48"
+      "id": 50722008,
+      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+      "score": 186,
+      "by": "ColinWright",
+      "comments": 39,
+      "time": "2026-12-01 22:32"
     },
     {
-      "id": 50767519,
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "id": 50780204,
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
       "score": 209,
-      "by": "shinryuu",
-      "comments": 40,
-      "time": "2026-12-04 22:01"
+      "by": "rexbee",
+      "comments": 84,
+      "time": "2026-12-06 02:14"
     },
     {
-      "id": 50769304,
-      "title": "Tinybrowser: A browser running directly in the browser",
-      "url": "https://tinybrowser.ericc.ch/",
-      "score": 139,
-      "by": "auraham",
-      "comments": 52,
-      "time": "2026-12-05 01:48"
+      "id": 50779419,
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "score": 389,
+      "by": "tosh",
+      "comments": 127,
+      "time": "2026-12-06 00:06"
     },
     {
-      "id": 50772060,
-      "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
-      "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
-      "score": 14,
-      "by": "hellcow",
+      "id": 50778049,
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
+      "score": 357,
+      "by": "starkparker",
+      "comments": 77,
+      "time": "2026-12-05 21:31"
+    },
+    {
+      "id": 50778976,
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "score": 232,
+      "by": "oleksg",
+      "comments": 83,
+      "time": "2026-12-05 23:13"
+    },
+    {
+      "id": 50765632,
+      "title": "The Busy Beaver Frontier (2020) [pdf]",
+      "url": "https://www.scottaaronson.com/papers/bb.pdf",
+      "score": 12,
+      "by": "srcreigh",
       "comments": 1,
-      "time": "2026-12-05 10:19"
+      "time": "2026-12-04 19:27"
     },
     {
-      "id": 50757517,
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "score": 611,
-      "by": "theanonymousone",
-      "comments": 408,
-      "time": "2026-12-04 07:24"
+      "id": 50776982,
+      "title": "The need for at least a third mobile OS option",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "score": 322,
+      "by": "brazukadev",
+      "comments": 269,
+      "time": "2026-12-05 19:30"
     },
     {
-      "id": 50764475,
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "score": 373,
-      "by": "speckx",
-      "comments": 221,
-      "time": "2026-12-04 18:03"
+      "id": 50780145,
+      "title": "Open Music Theory",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "score": 193,
+      "by": "gregsadetsky",
+      "comments": 39,
+      "time": "2026-12-06 02:03"
     },
     {
-      "id": 50772629,
-      "title": "Modern ThinkPads suck and I feel like a loser for buying new X1",
-      "url": "https://www.reddit.com/r/thinkpad/s/NPoyFragud",
-      "score": 15,
-      "by": "cromka",
-      "comments": 6,
-      "time": "2026-12-05 11:57"
+      "id": 50755200,
+      "title": "Stanford Lecture: Dr. Don Knuth \u2013 Claude and the Art of Computer Programming",
+      "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+      "score": 111,
+      "by": "froh",
+      "comments": 23,
+      "time": "2026-12-04 01:36"
     },
     {
-      "id": 50717996,
-      "title": "Dufuna canoe: world's second-oldest known boat",
-      "url": "https://en.wikipedia.org/wiki/Dufuna_canoe",
-      "score": 6,
-      "by": "bookofjoe",
+      "id": 50716565,
+      "title": "How Hot Are Mitochondria?",
+      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+      "score": 11,
+      "by": "mleighton",
       "comments": 0,
-      "time": "2026-12-01 17:29"
+      "time": "2026-12-01 15:58"
     },
     {
-      "id": 50769342,
-      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "score": 215,
-      "by": "xhevahir",
-      "comments": 138,
-      "time": "2026-12-05 01:56"
+      "id": 50774578,
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "score": 437,
+      "by": "doener",
+      "comments": 152,
+      "time": "2026-12-05 15:38"
     },
     {
-      "id": 50764364,
-      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-      "score": 258,
-      "by": "gnabgib",
-      "comments": 74,
-      "time": "2026-12-04 17:56"
+      "id": 50779630,
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "score": 153,
+      "by": "hochmartinez",
+      "comments": 41,
+      "time": "2026-12-06 00:37"
     },
     {
-      "id": 50729878,
-      "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
-      "url": "https://nand2mario.github.io/posts/2026/z86/",
-      "score": 54,
-      "by": "wicket",
-      "comments": 3,
-      "time": "2026-12-02 15:01"
+      "id": 50743840,
+      "title": "Handling dates and times in SQL queries with PostgreSQL",
+      "url": "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql",
+      "score": 9,
+      "by": "metfan",
+      "comments": 6,
+      "time": "2026-12-03 10:59"
     },
     {
-      "id": 50758542,
-      "title": "An OS with no threads: The Actor Model",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "score": 344,
-      "by": "ingve",
-      "comments": 151,
-      "time": "2026-12-04 09:34"
+      "id": 50781441,
+      "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+      "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+      "score": 29,
+      "by": "sucuri2",
+      "comments": 16,
+      "time": "2026-12-06 06:12"
     },
     {
-      "id": 50763084,
-      "title": "The spectrum between coding and vibe coding",
-      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "score": 217,
-      "by": "dimonomid",
-      "comments": 121,
-      "time": "2026-12-04 16:33"
+      "id": 50775795,
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "score": 352,
+      "by": "int08h",
+      "comments": 190,
+      "time": "2026-12-05 17:37"
     },
     {
-      "id": 50762625,
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "url": "https://github.com/weavon/weavon",
-      "score": 324,
-      "by": "deyvium",
-      "comments": 143,
-      "time": "2026-12-04 16:03"
+      "id": 50727227,
+      "title": "Two-Photon Mesoscope",
+      "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
+      "score": 70,
+      "by": "tobr",
+      "comments": 9,
+      "time": "2026-12-02 10:05"
     },
     {
-      "id": 50764457,
-      "title": "Open Source Volumetric Capture",
-      "url": "https://ritmps.github.io/chumps/",
-      "score": 163,
-      "by": "bongoherbert",
-      "comments": 2,
-      "time": "2026-12-04 18:01"
+      "id": 50717499,
+      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+      "url": "https://github.com/baidu/Unlimited-SVG/",
+      "score": 92,
+      "by": "tingletech",
+      "comments": 9,
+      "time": "2026-12-01 16:59"
+    },
+    {
+      "id": 50780294,
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "score": 83,
+      "by": "tomrod",
+      "comments": 22,
+      "time": "2026-12-06 02:30"
+    },
+    {
+      "id": 50776787,
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "score": 221,
+      "by": "robinpie",
+      "comments": 37,
+      "time": "2026-12-05 19:12"
+    },
+    {
+      "id": 50782250,
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)",
+      "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+      "score": 9,
+      "by": "charlie42",
+      "comments": 7,
+      "time": "2026-12-06 09:03"
+    },
+    {
+      "id": 50762542,
+      "title": "They should be dead: how snow insects survive freezing temps",
+      "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+      "score": 30,
+      "by": "titusblair",
+      "comments": 4,
+      "time": "2026-12-04 15:57"
+    },
+    {
+      "id": 50779417,
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "score": 95,
+      "by": "flawn",
+      "comments": 63,
+      "time": "2026-12-06 00:06"
+    },
+    {
+      "id": 50761662,
+      "title": "Owls in Towels",
+      "url": "https://owlsintowels.org/",
+      "score": 530,
+      "by": "jjgreen",
+      "comments": 50,
+      "time": "2026-12-04 14:55"
+    },
+    {
+      "id": 50777765,
+      "title": "Cryptography rumors are getting more specific",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "score": 223,
+      "by": "christophetd",
+      "comments": 145,
+      "time": "2026-12-05 20:59"
     }
   ]
 }
