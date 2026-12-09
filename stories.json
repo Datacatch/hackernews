@@ -1,276 +1,276 @@
 {
-  "fetched_at": "2026-12-08T15:16:29.647472",
+  "fetched_at": "2026-12-09T17:43:56.109227",
   "count": 30,
   "stories": [
     {
-      "id": 50807594,
-      "title": "HashiCorp Has Been Breached",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "score": 443,
-      "by": "Arqu",
-      "comments": 152,
-      "time": "2026-12-08 12:57"
-    },
-    {
-      "id": 50805617,
-      "title": "Ten years ago I asked HN for help",
-      "url": "#",
-      "score": 912,
-      "by": "throwAwayXYZ69",
-      "comments": 151,
-      "time": "2026-12-08 08:17"
-    },
-    {
-      "id": 50807349,
-      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
-      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
-      "score": 137,
-      "by": "DeepLogin",
+      "id": 50823377,
+      "title": "Theta. The first foundation model of neural networks",
+      "url": "https://weightspacelabs.ai/theta/",
+      "score": 237,
+      "by": "goatley",
       "comments": 101,
-      "time": "2026-12-08 12:29"
+      "time": "2026-12-09 14:59"
     },
     {
-      "id": 50807506,
-      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
-      "url": "https://superspl.at/scene/5a0f9818",
-      "score": 61,
-      "by": "danybittel",
-      "comments": 16,
-      "time": "2026-12-08 12:47"
-    },
-    {
-      "id": 50778436,
-      "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
-      "url": "https://norsewanderer.com/blog/BlogDSK7.html",
-      "score": 36,
-      "by": "mheilemann",
-      "comments": 18,
-      "time": "2026-12-05 22:10"
-    },
-    {
-      "id": 50798828,
-      "title": "Thank You HN: Six Years of Mathematics",
+      "id": 50822944,
+      "title": "Why are we taking AI executives seriously?",
       "url": "#",
-      "score": 1181,
-      "by": "susam",
-      "comments": 143,
-      "time": "2026-12-07 18:46"
+      "score": 549,
+      "by": "blackcatsec",
+      "comments": 441,
+      "time": "2026-12-09 14:23"
     },
     {
-      "id": 50809372,
-      "title": "Updates to R2 Pricing in 2027",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
-      "score": 3,
-      "by": "esnard",
-      "comments": 0,
-      "time": "2026-12-08 15:11"
+      "id": 50818064,
+      "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "score": 651,
+      "by": "droidjj",
+      "comments": 191,
+      "time": "2026-12-09 03:30"
     },
     {
-      "id": 50800677,
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "score": 701,
-      "by": "acossta",
-      "comments": 160,
-      "time": "2026-12-07 21:06"
+      "id": 50818663,
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "score": 395,
+      "by": "datruck",
+      "comments": 178,
+      "time": "2026-12-09 05:08"
     },
     {
-      "id": 50775173,
-      "title": "Ladies of the Kasbah, the Story of Ireland's Most Infamous Brothel",
-      "url": "https://garethstack.wordpress.com/2026/12/05/ladies-of-the-kasbah-the-story-of-irelands-most-infamous-brothel-and-the-women-who-worked-there/",
-      "score": 18,
-      "by": "dbspin",
-      "comments": 3,
-      "time": "2026-12-05 16:35"
+      "id": 50774622,
+      "title": "Understanding the VP \u2260 VNP Proof",
+      "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
+      "score": 43,
+      "by": "lowdanie",
+      "comments": 14,
+      "time": "2026-12-05 15:42"
     },
     {
-      "id": 50797973,
-      "title": "Ask HN: Is learning a waste of time?",
-      "url": "#",
-      "score": 870,
-      "by": "dylanhouli",
-      "comments": 763,
-      "time": "2026-12-07 17:37"
-    },
-    {
-      "id": 50805459,
-      "title": "Jeveration: A frozen vision-language model \u2013> 512 px image as one decision",
-      "url": "https://carol-lyh.github.io/Jeveration/",
-      "score": 118,
-      "by": "Naracion",
-      "comments": 17,
-      "time": "2026-12-08 07:54"
-    },
-    {
-      "id": 50807128,
-      "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
-      "url": "https://questdb.com/careers/core-database-engineer/",
-      "score": 1,
-      "by": "nhourcard",
-      "comments": 0,
-      "time": "2026-12-08 12:02"
-    },
-    {
-      "id": 50802204,
-      "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
-      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-      "score": 508,
-      "by": "magoghm",
-      "comments": 480,
-      "time": "2026-12-07 23:34"
-    },
-    {
-      "id": 50782864,
-      "title": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
-      "url": "#",
-      "score": 57,
-      "by": "_samt_",
+      "id": 50825328,
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "score": 32,
+      "by": "geox",
       "comments": 12,
-      "time": "2026-12-06 11:01"
+      "time": "2026-12-09 17:06"
     },
     {
-      "id": 50803268,
-      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "score": 313,
-      "by": "wglb",
-      "comments": 172,
-      "time": "2026-12-08 01:43"
+      "id": 50822639,
+      "title": "SwiftCrossUI",
+      "url": "https://swiftcrossui.dev",
+      "score": 39,
+      "by": "frizlab",
+      "comments": 4,
+      "time": "2026-12-09 13:57"
     },
     {
-      "id": 50809016,
-      "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
-      "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
-      "score": 3,
-      "by": "mfrw",
-      "comments": 0,
-      "time": "2026-12-08 14:45"
+      "id": 50810966,
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "score": 1243,
+      "by": "ollin",
+      "comments": 568,
+      "time": "2026-12-08 17:03"
     },
     {
-      "id": 50783076,
-      "title": "Nokia Composer in 512 Bytes",
-      "url": "https://zserge.com/posts/nokia/",
-      "score": 65,
-      "by": "sph",
-      "comments": 16,
-      "time": "2026-12-06 11:42"
+      "id": 50780575,
+      "title": "The 10 Levels of Shader Math",
+      "url": "https://fragcoord.xyz/t/tf1bv2g5",
+      "score": 273,
+      "by": "azhenley",
+      "comments": 61,
+      "time": "2026-12-06 03:20"
     },
     {
-      "id": 50803168,
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "url": "https://mrbruh.com/zoom/",
-      "score": 282,
-      "by": "mtlynch",
-      "comments": 45,
-      "time": "2026-12-08 01:32"
+      "id": 50823972,
+      "title": "Hetzner threatened to lock out BetterStack",
+      "url": "https://betterstack.com/blog/hetzner-locks-our-servers/",
+      "score": 150,
+      "by": "Liriel",
+      "comments": 103,
+      "time": "2026-12-09 15:41"
     },
     {
-      "id": 50796504,
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "url": "#",
-      "score": 437,
-      "by": "nonethewiser",
-      "comments": 388,
-      "time": "2026-12-07 15:39"
+      "id": 50809071,
+      "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "score": 1024,
+      "by": "encyclopedism",
+      "comments": 656,
+      "time": "2026-12-08 14:48"
     },
     {
-      "id": 50800830,
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "score": 328,
-      "by": "talboren",
-      "comments": 109,
-      "time": "2026-12-07 21:20"
+      "id": 50783705,
+      "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
+      "url": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf",
+      "score": 63,
+      "by": "Bluestein",
+      "comments": 23,
+      "time": "2026-12-06 13:36"
     },
     {
-      "id": 50797510,
-      "title": "They are vibecoding in the field",
-      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "score": 638,
-      "by": "nathanfig",
-      "comments": 337,
-      "time": "2026-12-07 17:00"
-    },
-    {
-      "id": 50799662,
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "url": "https://cohere.com/blog/transcribe-2",
-      "score": 400,
-      "by": "handfuloflight",
-      "comments": 115,
-      "time": "2026-12-07 19:49"
-    },
-    {
-      "id": 50773985,
-      "title": "Chrome Prerendering Is Weird",
-      "url": "https://tombennet.dev/blog/chrome-prerendering-is-weird",
-      "score": 85,
-      "by": "bucket2015",
-      "comments": 31,
-      "time": "2026-12-05 14:36"
-    },
-    {
-      "id": 50803387,
-      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-      "url": "https://zhoujingyu.com/nedo/",
-      "score": 149,
-      "by": "lnyan",
-      "comments": 20,
-      "time": "2026-12-08 02:03"
-    },
-    {
-      "id": 50807583,
-      "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
-      "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
-      "score": 66,
-      "by": "gwu78",
-      "comments": 64,
-      "time": "2026-12-08 12:56"
-    },
-    {
-      "id": 50799160,
-      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-      "url": "https://defyallchallenges.com/",
+      "id": 50813672,
+      "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
       "score": 454,
-      "by": "blnkhz",
-      "comments": 98,
-      "time": "2026-12-07 19:11"
-    },
-    {
-      "id": 50767286,
-      "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
-      "url": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games",
-      "score": 121,
-      "by": "haunter",
+      "by": "tptacek",
       "comments": 184,
-      "time": "2026-12-04 21:40"
+      "time": "2026-12-08 19:57"
     },
     {
-      "id": 50805448,
-      "title": "Asked coding agents to record the problems while working, they recorded nothing",
-      "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
-      "score": 41,
-      "by": "nvmdbljstm",
-      "comments": 17,
-      "time": "2026-12-08 07:52"
+      "id": 50771154,
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "score": 221,
+      "by": "tech234a",
+      "comments": 65,
+      "time": "2026-12-05 07:26"
     },
     {
-      "id": 50797321,
-      "title": "Small acts of kindness matter more than you think (2023)",
-      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-      "score": 420,
-      "by": "NaOH",
-      "comments": 247,
-      "time": "2026-12-07 16:44"
+      "id": 50810026,
+      "title": "Solving the K8s-1M Problem",
+      "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
+      "score": 27,
+      "by": "g0xA52A2A",
+      "comments": 4,
+      "time": "2026-12-08 15:59"
     },
     {
-      "id": 50793983,
-      "title": "Critical Vulnerability Chain in TeamViewer Clients",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "score": 570,
-      "by": "gaybees",
-      "comments": 155,
-      "time": "2026-12-07 11:35"
+      "id": 50819142,
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "score": 144,
+      "by": "signa11",
+      "comments": 29,
+      "time": "2026-12-09 06:28"
+    },
+    {
+      "id": 50812260,
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "score": 399,
+      "by": "tosh",
+      "comments": 995,
+      "time": "2026-12-08 18:25"
+    },
+    {
+      "id": 50810899,
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "score": 576,
+      "by": "vinhnx",
+      "comments": 192,
+      "time": "2026-12-08 17:00"
+    },
+    {
+      "id": 50818230,
+      "title": "Building a networking switch ASIC chip",
+      "url": "https://essenceia.github.io/projects/expresso/",
+      "score": 180,
+      "by": "TanZeng",
+      "comments": 22,
+      "time": "2026-12-09 03:59"
+    },
+    {
+      "id": 50814216,
+      "title": "The Unruh effect, without the acceleration",
+      "url": "https://physics.aps.org/articles/pdf/10.1103/Physics.19.160",
+      "score": 33,
+      "by": "marjancek",
+      "comments": 9,
+      "time": "2026-12-08 20:36"
+    },
+    {
+      "id": 50813095,
+      "title": "Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "score": 477,
+      "by": "lnivlac",
+      "comments": 123,
+      "time": "2026-12-08 19:19"
+    },
+    {
+      "id": 50806994,
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "score": 461,
+      "by": "mpweiher",
+      "comments": 402,
+      "time": "2026-12-08 11:43"
+    },
+    {
+      "id": 50773150,
+      "title": "Why did big pharmaceutical companies abandon antibiotics?",
+      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+      "score": 225,
+      "by": "Brajeshwar",
+      "comments": 235,
+      "time": "2026-12-05 13:10"
+    },
+    {
+      "id": 50808749,
+      "title": "Ask HN: I'm burned out",
+      "url": "#",
+      "score": 1064,
+      "by": "allanmacgregor",
+      "comments": 572,
+      "time": "2026-12-08 14:25"
+    },
+    {
+      "id": 50818260,
+      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+      "url": "https://daemonless.io/",
+      "score": 105,
+      "by": "mr_person",
+      "comments": 11,
+      "time": "2026-12-09 04:05"
+    },
+    {
+      "id": 50788503,
+      "title": "Ed448 \u2013 Goldilocks and Elliptic Curve Cryptography",
+      "url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
+      "score": 121,
+      "by": "zdw",
+      "comments": 52,
+      "time": "2026-12-06 22:25"
+    },
+    {
+      "id": 50813949,
+      "title": "On Czech Cubist architecture",
+      "url": "https://newcriterion.com/article/czech-please/",
+      "score": 49,
+      "by": "beatstop",
+      "comments": 10,
+      "time": "2026-12-08 20:18"
+    },
+    {
+      "id": 50814250,
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "score": 251,
+      "by": "qainsights",
+      "comments": 78,
+      "time": "2026-12-08 20:39"
+    },
+    {
+      "id": 50784426,
+      "title": "Confessions of a Good Samaritan Coder",
+      "url": "https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/",
+      "score": 34,
+      "by": "jonotime",
+      "comments": 24,
+      "time": "2026-12-06 15:14"
+    },
+    {
+      "id": 50804628,
+      "title": "The New Autodidacts",
+      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+      "score": 221,
+      "by": "samclemens",
+      "comments": 91,
+      "time": "2026-12-08 05:33"
     }
   ]
 }
