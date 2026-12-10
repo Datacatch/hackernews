@@ -1,276 +1,276 @@
 {
-  "fetched_at": "2026-12-09T17:43:56.109227",
+  "fetched_at": "2026-12-10T19:21:47.212275",
   "count": 30,
   "stories": [
     {
-      "id": 50823377,
-      "title": "Theta. The first foundation model of neural networks",
-      "url": "https://weightspacelabs.ai/theta/",
-      "score": 237,
-      "by": "goatley",
-      "comments": 101,
-      "time": "2026-12-09 14:59"
+      "id": 50841026,
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "score": 212,
+      "by": "acossta",
+      "comments": 96,
+      "time": "2026-12-10 17:17"
     },
     {
-      "id": 50822944,
-      "title": "Why are we taking AI executives seriously?",
+      "id": 50836606,
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "score": 727,
+      "by": "qznc",
+      "comments": 334,
+      "time": "2026-12-10 11:14"
+    },
+    {
+      "id": 50842707,
+      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+      "score": 20,
+      "by": "theanonymousone",
+      "comments": 1,
+      "time": "2026-12-10 19:11"
+    },
+    {
+      "id": 50837516,
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "score": 479,
+      "by": "theanonymousone",
+      "comments": 72,
+      "time": "2026-12-10 12:50"
+    },
+    {
+      "id": 50838361,
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "score": 203,
+      "by": "acossta",
+      "comments": 26,
+      "time": "2026-12-10 14:04"
+    },
+    {
+      "id": 50837118,
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "score": 2576,
+      "by": "hyperknot",
+      "comments": 667,
+      "time": "2026-12-10 12:11"
+    },
+    {
+      "id": 50836021,
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "score": 892,
+      "by": "janee",
+      "comments": 556,
+      "time": "2026-12-10 10:10"
+    },
+    {
+      "id": 50798046,
+      "title": "Raspberry Pi 5 sees suspend to RAM support",
+      "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
+      "score": 198,
+      "by": "ishikawa",
+      "comments": 79,
+      "time": "2026-12-07 17:43"
+    },
+    {
+      "id": 50842243,
+      "title": "CSS Wrapped 2026",
+      "url": "https://developer.chrome.com/blog/css-wrapped-2026",
+      "score": 11,
+      "by": "ChrisArchitect",
+      "comments": 2,
+      "time": "2026-12-10 18:42"
+    },
+    {
+      "id": 50821619,
+      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+      "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+      "score": 164,
+      "by": "mooreds",
+      "comments": 71,
+      "time": "2026-12-09 12:09"
+    },
+    {
+      "id": 50842022,
+      "title": "Private equity is making pet care worse, vets and owners say",
+      "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+      "score": 185,
+      "by": "anigbrowl",
+      "comments": 132,
+      "time": "2026-12-10 18:25"
+    },
+    {
+      "id": 50840177,
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
       "url": "#",
-      "score": 549,
-      "by": "blackcatsec",
-      "comments": 441,
-      "time": "2026-12-09 14:23"
+      "score": 92,
+      "by": "ilyaster",
+      "comments": 84,
+      "time": "2026-12-10 16:14"
     },
     {
-      "id": 50818064,
-      "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
-      "url": "https://github.com/google/anneal",
-      "score": 651,
-      "by": "droidjj",
-      "comments": 191,
-      "time": "2026-12-09 03:30"
+      "id": 50792353,
+      "title": "The Future of Transistor Wires Is the Topological Conductor",
+      "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+      "score": 30,
+      "by": "girish_r",
+      "comments": 5,
+      "time": "2026-12-07 07:42"
     },
     {
-      "id": 50818663,
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "score": 395,
-      "by": "datruck",
-      "comments": 178,
-      "time": "2026-12-09 05:08"
+      "id": 50841671,
+      "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+      "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+      "score": 80,
+      "by": "Betelbuddy",
+      "comments": 33,
+      "time": "2026-12-10 18:03"
     },
     {
-      "id": 50774622,
-      "title": "Understanding the VP \u2260 VNP Proof",
-      "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
-      "score": 43,
-      "by": "lowdanie",
-      "comments": 14,
-      "time": "2026-12-05 15:42"
-    },
-    {
-      "id": 50825328,
-      "title": "Anthropic tries to block Claude from being used to crack security systems",
-      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-      "score": 32,
-      "by": "geox",
-      "comments": 12,
-      "time": "2026-12-09 17:06"
-    },
-    {
-      "id": 50822639,
-      "title": "SwiftCrossUI",
-      "url": "https://swiftcrossui.dev",
-      "score": 39,
-      "by": "frizlab",
-      "comments": 4,
-      "time": "2026-12-09 13:57"
-    },
-    {
-      "id": 50810966,
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "score": 1243,
-      "by": "ollin",
-      "comments": 568,
-      "time": "2026-12-08 17:03"
-    },
-    {
-      "id": 50780575,
-      "title": "The 10 Levels of Shader Math",
-      "url": "https://fragcoord.xyz/t/tf1bv2g5",
-      "score": 273,
-      "by": "azhenley",
-      "comments": 61,
-      "time": "2026-12-06 03:20"
-    },
-    {
-      "id": 50823972,
-      "title": "Hetzner threatened to lock out BetterStack",
-      "url": "https://betterstack.com/blog/hetzner-locks-our-servers/",
-      "score": 150,
-      "by": "Liriel",
-      "comments": 103,
-      "time": "2026-12-09 15:41"
-    },
-    {
-      "id": 50809071,
-      "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "score": 1024,
-      "by": "encyclopedism",
-      "comments": 656,
-      "time": "2026-12-08 14:48"
-    },
-    {
-      "id": 50783705,
-      "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
-      "url": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf",
-      "score": 63,
-      "by": "Bluestein",
-      "comments": 23,
-      "time": "2026-12-06 13:36"
-    },
-    {
-      "id": 50813672,
-      "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "score": 454,
-      "by": "tptacek",
-      "comments": 184,
-      "time": "2026-12-08 19:57"
-    },
-    {
-      "id": 50771154,
-      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
-      "score": 221,
-      "by": "tech234a",
-      "comments": 65,
-      "time": "2026-12-05 07:26"
-    },
-    {
-      "id": 50810026,
-      "title": "Solving the K8s-1M Problem",
-      "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
-      "score": 27,
-      "by": "g0xA52A2A",
-      "comments": 4,
-      "time": "2026-12-08 15:59"
-    },
-    {
-      "id": 50819142,
-      "title": "The Intel 8087 chip: logarithm algorithms",
-      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-      "score": 144,
-      "by": "signa11",
-      "comments": 29,
-      "time": "2026-12-09 06:28"
-    },
-    {
-      "id": 50812260,
-      "title": "I am curious about the anti-AI motivations",
-      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-      "score": 399,
-      "by": "tosh",
-      "comments": 995,
-      "time": "2026-12-08 18:25"
-    },
-    {
-      "id": 50810899,
-      "title": "State of AI, 2026",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "score": 576,
-      "by": "vinhnx",
-      "comments": 192,
-      "time": "2026-12-08 17:00"
-    },
-    {
-      "id": 50818230,
-      "title": "Building a networking switch ASIC chip",
-      "url": "https://essenceia.github.io/projects/expresso/",
-      "score": 180,
-      "by": "TanZeng",
-      "comments": 22,
-      "time": "2026-12-09 03:59"
-    },
-    {
-      "id": 50814216,
-      "title": "The Unruh effect, without the acceleration",
-      "url": "https://physics.aps.org/articles/pdf/10.1103/Physics.19.160",
-      "score": 33,
-      "by": "marjancek",
-      "comments": 9,
-      "time": "2026-12-08 20:36"
-    },
-    {
-      "id": 50813095,
-      "title": "Vega",
-      "url": "https://www.nianticspatial.com/blog/vega",
-      "score": 477,
-      "by": "lnivlac",
-      "comments": 123,
-      "time": "2026-12-08 19:19"
-    },
-    {
-      "id": 50806994,
-      "title": "Local LLM development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "score": 461,
-      "by": "mpweiher",
-      "comments": 402,
-      "time": "2026-12-08 11:43"
-    },
-    {
-      "id": 50773150,
-      "title": "Why did big pharmaceutical companies abandon antibiotics?",
-      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-      "score": 225,
-      "by": "Brajeshwar",
-      "comments": 235,
-      "time": "2026-12-05 13:10"
-    },
-    {
-      "id": 50808749,
-      "title": "Ask HN: I'm burned out",
+      "id": 50840628,
+      "title": "Show HN: Cekura \u2013 Benchmarking emotional intelligence in voice AI",
       "url": "#",
-      "score": 1064,
-      "by": "allanmacgregor",
-      "comments": 572,
-      "time": "2026-12-08 14:25"
-    },
-    {
-      "id": 50818260,
-      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-      "url": "https://daemonless.io/",
-      "score": 105,
-      "by": "mr_person",
+      "score": 20,
+      "by": "atarus",
       "comments": 11,
-      "time": "2026-12-09 04:05"
+      "time": "2026-12-10 16:47"
     },
     {
-      "id": 50788503,
-      "title": "Ed448 \u2013 Goldilocks and Elliptic Curve Cryptography",
-      "url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
-      "score": 121,
+      "id": 50833569,
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://github.com/tiann/iDroid",
+      "score": 472,
+      "by": "jeswin",
+      "comments": 163,
+      "time": "2026-12-10 04:39"
+    },
+    {
+      "id": 50822096,
+      "title": "Tank Museum now closed as water pours in from 264 separate leaks",
+      "url": "https://www.forcesnews.com/technology/land-vehicles/tank-museum-now-closed-until-further-notice-water-pours-264-separate-leaks",
+      "score": 5,
+      "by": "RobotToaster",
+      "comments": 1,
+      "time": "2026-12-09 13:04"
+    },
+    {
+      "id": 50837498,
+      "title": "Programming Vehicles in Games",
+      "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+      "score": 134,
+      "by": "sph",
+      "comments": 34,
+      "time": "2026-12-10 12:48"
+    },
+    {
+      "id": 50797314,
+      "title": "C# NATS: C# AI and distributed computing",
+      "url": "https://github.com/nats-io/nats.net",
+      "score": 53,
+      "by": "northlondoner",
+      "comments": 16,
+      "time": "2026-12-07 16:44"
+    },
+    {
+      "id": 50817238,
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "score": 233,
+      "by": "toomuchtodo",
+      "comments": 116,
+      "time": "2026-12-09 01:34"
+    },
+    {
+      "id": 50814585,
+      "title": "OpenWrt: Changes to the Security Support Policy",
+      "url": "https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html",
+      "score": 50,
+      "by": "mzajc",
+      "comments": 14,
+      "time": "2026-12-08 21:06"
+    },
+    {
+      "id": 50837317,
+      "title": "Unpatched Critical Vulnerabilities in Orjson",
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "score": 154,
+      "by": "ingve",
+      "comments": 26,
+      "time": "2026-12-10 12:32"
+    },
+    {
+      "id": 50803339,
+      "title": "Beyond Booleans (2025)",
+      "url": "https://overreacted.io/beyond-booleans/",
+      "score": 29,
+      "by": "burntcaramel",
+      "comments": 5,
+      "time": "2026-12-08 01:55"
+    },
+    {
+      "id": 50807851,
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "score": 303,
+      "by": "LaurensBER",
+      "comments": 94,
+      "time": "2026-12-08 13:18"
+    },
+    {
+      "id": 50831660,
+      "title": "The x86-64 levels do not match the hardware",
+      "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+      "score": 79,
       "by": "zdw",
-      "comments": 52,
-      "time": "2026-12-06 22:25"
+      "comments": 53,
+      "time": "2026-12-10 00:43"
     },
     {
-      "id": 50813949,
-      "title": "On Czech Cubist architecture",
-      "url": "https://newcriterion.com/article/czech-please/",
-      "score": 49,
-      "by": "beatstop",
-      "comments": 10,
-      "time": "2026-12-08 20:18"
+      "id": 50835309,
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "score": 176,
+      "by": "romania1",
+      "comments": 66,
+      "time": "2026-12-10 08:34"
     },
     {
-      "id": 50814250,
-      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-      "score": 251,
-      "by": "qainsights",
-      "comments": 78,
-      "time": "2026-12-08 20:39"
+      "id": 50835970,
+      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+      "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+      "score": 95,
+      "by": "tee-es-gee",
+      "comments": 20,
+      "time": "2026-12-10 10:04"
     },
     {
-      "id": 50784426,
-      "title": "Confessions of a Good Samaritan Coder",
-      "url": "https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/",
-      "score": 34,
-      "by": "jonotime",
-      "comments": 24,
-      "time": "2026-12-06 15:14"
+      "id": 50835942,
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "score": 237,
+      "by": "walterbell",
+      "comments": 219,
+      "time": "2026-12-10 10:00"
     },
     {
-      "id": 50804628,
-      "title": "The New Autodidacts",
-      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
-      "score": 221,
-      "by": "samclemens",
-      "comments": 91,
-      "time": "2026-12-08 05:33"
+      "id": 50829167,
+      "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "score": 562,
+      "by": "akka47",
+      "comments": 281,
+      "time": "2026-12-09 21:29"
+    },
+    {
+      "id": 50838714,
+      "title": "ShinyHunters' FBI hack hit 100k people, including judges, White House staff",
+      "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
+      "score": 111,
+      "by": "geox",
+      "comments": 27,
+      "time": "2026-12-10 14:31"
     }
   ]
 }
