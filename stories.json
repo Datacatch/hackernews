@@ -1,276 +1,276 @@
 {
-  "fetched_at": "2026-12-11T20:35:08.251834",
+  "fetched_at": "2026-12-12T19:22:49.494294",
   "count": 30,
   "stories": [
+    {
+      "id": 50867875,
+      "title": "OpenAI proves the abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "score": 203,
+      "by": "asdfologist",
+      "comments": 167,
+      "time": "2026-12-12 18:11"
+    },
+    {
+      "id": 50867196,
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "score": 112,
+      "by": "coconutrandom",
+      "comments": 22,
+      "time": "2026-12-12 17:02"
+    },
+    {
+      "id": 50867581,
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "score": 67,
+      "by": "throwaway887228",
+      "comments": 14,
+      "time": "2026-12-12 17:42"
+    },
+    {
+      "id": 50864336,
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "score": 416,
+      "by": "DeepLogin",
+      "comments": 235,
+      "time": "2026-12-12 10:14"
+    },
+    {
+      "id": 50863065,
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "score": 585,
+      "by": "LatentFox",
+      "comments": 166,
+      "time": "2026-12-12 06:09"
+    },
+    {
+      "id": 50867684,
+      "title": "QEMU is wasting your time",
+      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+      "score": 47,
+      "by": "ingve",
+      "comments": 11,
+      "time": "2026-12-12 17:52"
+    },
     {
       "id": 50857431,
       "title": "GPT-6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "score": 530,
+      "score": 1697,
       "by": "sfkgtbor",
-      "comments": 271,
+      "comments": 946,
       "time": "2026-12-11 18:57"
     },
     {
-      "id": 50856029,
-      "title": "Revealed: UK Police Are Using Phone-Extraction Technology Against Activists",
-      "url": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
-      "score": 326,
-      "by": "latein",
-      "comments": 204,
-      "time": "2026-12-11 17:16"
+      "id": 50866006,
+      "title": "Ptolemy \u2013 A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "url": "https://github.com/dadanobel/ptolemy",
+      "score": 60,
+      "by": "ranger_danger",
+      "comments": 15,
+      "time": "2026-12-12 14:46"
     },
     {
-      "id": 50856761,
-      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-      "score": 158,
-      "by": "g-b-r",
-      "comments": 37,
-      "time": "2026-12-11 18:09"
+      "id": 50866224,
+      "title": "Where We Live, and Where We Don't",
+      "url": "https://wherewelive.bogachev.fr/",
+      "score": 97,
+      "by": "jonbaer",
+      "comments": 38,
+      "time": "2026-12-12 15:10"
+    },
+    {
+      "id": 50864434,
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "score": 151,
+      "by": "plainprince",
+      "comments": 93,
+      "time": "2026-12-12 10:35"
+    },
+    {
+      "id": 50862859,
+      "title": "Notes on the TRACE Act",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "score": 293,
+      "by": "neil_macintyre",
+      "comments": 121,
+      "time": "2026-12-12 05:16"
+    },
+    {
+      "id": 50866496,
+      "title": "Southern Ocean nears ominous shell-dissolving threshold",
+      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+      "score": 109,
+      "by": "pseudolus",
+      "comments": 115,
+      "time": "2026-12-12 15:44"
+    },
+    {
+      "id": 50861500,
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "score": 531,
+      "by": "jdjxicndkso",
+      "comments": 136,
+      "time": "2026-12-12 01:09"
+    },
+    {
+      "id": 50865651,
+      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+      "url": "https://github.com/Azzurriii/egron",
+      "score": 61,
+      "by": "azzurriii",
+      "comments": 20,
+      "time": "2026-12-12 14:06"
+    },
+    {
+      "id": 50805363,
+      "title": "Show HN: I built a Simulink alternative that runs in the browser",
+      "url": "https://modeloop.app/",
+      "score": 19,
+      "by": "lucamark",
+      "comments": 3,
+      "time": "2026-12-08 07:40"
+    },
+    {
+      "id": 50838363,
+      "title": "Show HN: I built a retro game console for my kids",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "score": 374,
+      "by": "simedw",
+      "comments": 98,
+      "time": "2026-12-10 14:04"
+    },
+    {
+      "id": 50853798,
+      "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+      "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
+      "score": 80,
+      "by": "JKCalhoun",
+      "comments": 12,
+      "time": "2026-12-11 14:46"
+    },
+    {
+      "id": 50860580,
+      "title": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "score": 391,
+      "by": "rowbin",
+      "comments": 104,
+      "time": "2026-12-11 23:10"
+    },
+    {
+      "id": 50868206,
+      "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+      "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+      "score": 35,
+      "by": "yogthos",
+      "comments": 19,
+      "time": "2026-12-12 18:43"
+    },
+    {
+      "id": 50843385,
+      "title": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo",
+      "score": 5,
+      "by": "helsinkiandrew",
+      "comments": 0,
+      "time": "2026-12-10 19:53"
+    },
+    {
+      "id": 50859578,
+      "title": "Portable Markdown \u2013 A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "score": 535,
+      "by": "tilt",
+      "comments": 251,
+      "time": "2026-12-11 21:32"
+    },
+    {
+      "id": 50859662,
+      "title": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "score": 457,
+      "by": "RachelF",
+      "comments": 135,
+      "time": "2026-12-11 21:40"
+    },
+    {
+      "id": 50829712,
+      "title": "Theorems That Scale",
+      "url": "https://theorem.dev/blog/theorems-that-scale/",
+      "score": 62,
+      "by": "eatitraw",
+      "comments": 21,
+      "time": "2026-12-09 22:08"
+    },
+    {
+      "id": 50829295,
+      "title": "Topology and Homotopy Groups of Spheres",
+      "url": "https://tobilehman.com/math/homotopy/",
+      "score": 28,
+      "by": "mathgenius",
+      "comments": 8,
+      "time": "2026-12-09 21:39"
+    },
+    {
+      "id": 50868312,
+      "title": "Introducing Powercore | Tesla Megapack",
+      "url": "https://www.youtube.com/watch?v=ttP8a-bwyMs",
+      "score": 7,
+      "by": "ksec",
+      "comments": 2,
+      "time": "2026-12-12 18:53"
+    },
+    {
+      "id": 50838312,
+      "title": "The Swamp of Brilliant Ideas",
+      "url": "https://ssg.dev/the-swamp-of-brilliant-ideas/",
+      "score": 75,
+      "by": "surprisetalk",
+      "comments": 23,
+      "time": "2026-12-10 14:00"
+    },
+    {
+      "id": 50825488,
+      "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+      "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+      "score": 228,
+      "by": "louwrentius",
+      "comments": 204,
+      "time": "2026-12-09 17:17"
     },
     {
       "id": 50857365,
       "title": "Jank is being renamed to ClojureNative",
       "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "score": 120,
+      "score": 446,
       "by": "sourdecor",
-      "comments": 15,
+      "comments": 91,
       "time": "2026-12-11 18:53"
     },
     {
-      "id": 50850418,
-      "title": "OpenFace \u2013 A permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "score": 738,
-      "by": "RachelF",
-      "comments": 151,
-      "time": "2026-12-11 08:57"
-    },
-    {
-      "id": 50855968,
-      "title": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "score": 90,
-      "by": "mrkn1",
-      "comments": 20,
-      "time": "2026-12-11 17:12"
-    },
-    {
-      "id": 50856949,
-      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
-      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-      "score": 29,
-      "by": "thebeardisred",
-      "comments": 6,
-      "time": "2026-12-11 18:23"
-    },
-    {
-      "id": 50856392,
-      "title": "Lean is cool, but have you heard of Dafny?",
-      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-      "score": 54,
-      "by": "gavinray",
-      "comments": 13,
-      "time": "2026-12-11 17:42"
-    },
-    {
-      "id": 50856305,
-      "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
-      "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
-      "score": 43,
-      "by": "ibobev",
-      "comments": 30,
-      "time": "2026-12-11 17:36"
-    },
-    {
-      "id": 50848787,
-      "title": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "score": 1034,
-      "by": "lxe",
-      "comments": 179,
-      "time": "2026-12-11 05:00"
-    },
-    {
-      "id": 50856699,
-      "title": "Crush v1.0.0",
-      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-      "score": 80,
-      "by": "andreynering",
-      "comments": 61,
-      "time": "2026-12-11 18:05"
-    },
-    {
-      "id": 50857341,
-      "title": "What insurance claims say about Waymo safety",
-      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
-      "score": 97,
-      "by": "Animats",
-      "comments": 59,
-      "time": "2026-12-11 18:51"
-    },
-    {
-      "id": 50852427,
-      "title": "A Statement from Cryptography Researchers",
-      "url": "https://cryptography-letter.ai",
-      "score": 232,
-      "by": "johnwards",
-      "comments": 59,
-      "time": "2026-12-11 13:13"
-    },
-    {
-      "id": 50852005,
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "score": 1545,
-      "by": "theorchid",
-      "comments": 751,
-      "time": "2026-12-11 12:28"
-    },
-    {
-      "id": 50836838,
-      "title": "DeepSeek weighs $250B IPO, filing by February",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "score": 411,
-      "by": "ftchd",
-      "comments": 428,
-      "time": "2026-12-10 11:40"
-    },
-    {
-      "id": 50852616,
-      "title": "Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",
-      "url": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
-      "score": 41,
-      "by": "acossta",
-      "comments": 2,
-      "time": "2026-12-11 13:28"
-    },
-    {
-      "id": 50856923,
-      "title": "Dark Mode for HN (Request)",
+      "id": 50854831,
+      "title": "Ask HN: Technical books for learning AI?",
       "url": "#",
-      "score": 183,
-      "by": "jeomon",
-      "comments": 96,
-      "time": "2026-12-11 18:20"
+      "score": 337,
+      "by": "Hack3r1729",
+      "comments": 137,
+      "time": "2026-12-11 15:57"
     },
     {
-      "id": 50850084,
-      "title": "Compromising Global Passport, Visa and Immigration Systems",
-      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-      "score": 406,
-      "by": "matteason",
-      "comments": 151,
-      "time": "2026-12-11 08:17"
-    },
-    {
-      "id": 50823760,
-      "title": "The Oscillating Pendulum Is Bamboozling",
-      "url": "https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling",
-      "score": 25,
-      "by": "crescit_eundo",
-      "comments": 3,
-      "time": "2026-12-09 15:27"
-    },
-    {
-      "id": 50854826,
-      "title": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
-      "url": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/",
-      "score": 41,
-      "by": "rbanffy",
-      "comments": 2,
-      "time": "2026-12-11 15:56"
-    },
-    {
-      "id": 50854844,
-      "title": "France24 Proves Iran Is Using Starlink to Target U.S. Troops",
-      "url": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
-      "score": 210,
-      "by": "speckx",
-      "comments": 79,
-      "time": "2026-12-11 15:58"
-    },
-    {
-      "id": 50854703,
-      "title": "Stop the STOP CSAM Act",
-      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-      "score": 660,
-      "by": "matthewdgreen",
-      "comments": 208,
-      "time": "2026-12-11 15:49"
-    },
-    {
-      "id": 50852409,
-      "title": "Decoding FAT12 FAT entries by hand: 12-bit packing, odd and even clusters",
-      "url": "https://bjoern-goetz.com/articles/decoding-fat12-fat-entries",
-      "score": 6,
-      "by": "BjoernGoetz",
-      "comments": 2,
-      "time": "2026-12-11 13:11"
-    },
-    {
-      "id": 50819034,
-      "title": "Tensordyne is making AI more efficient using logarithms",
-      "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
-      "score": 75,
-      "by": "JumpCrisscross",
-      "comments": 11,
-      "time": "2026-12-09 06:11"
-    },
-    {
-      "id": 50852885,
-      "title": "HashiCorp hasn't updated about the breach since 44 hours",
-      "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
-      "score": 305,
-      "by": "frostbyte64",
-      "comments": 114,
-      "time": "2026-12-11 13:44"
-    },
-    {
-      "id": 50853931,
-      "title": "Radius",
-      "url": "https://earendil.com/posts/radius/",
-      "score": 211,
-      "by": "soheilpro",
-      "comments": 159,
-      "time": "2026-12-11 14:57"
-    },
-    {
-      "id": 50799027,
-      "title": "I'm Back to Daily-Driving a BlackBerry Kind Of",
-      "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
-      "score": 112,
-      "by": "evakhoury",
-      "comments": 57,
-      "time": "2026-12-07 19:03"
-    },
-    {
-      "id": 50853105,
-      "title": "Postgres 19: JIT Defaults Are Flip-Flopping",
-      "url": "https://www.snowflake.com/en/blog/engineering/postgres-19-jit-default-change/",
-      "score": 38,
-      "by": "plaur782",
-      "comments": 15,
-      "time": "2026-12-11 13:56"
-    },
-    {
-      "id": 50854365,
-      "title": "Drones that land on live power lines and recharge from the magnetic field",
-      "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
-      "score": 24,
-      "by": "bookofjoe",
-      "comments": 5,
-      "time": "2026-12-11 15:26"
-    },
-    {
-      "id": 50841857,
-      "title": "IPLisp: A Lisp 1.5 written in IPL-V",
-      "url": "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp",
-      "score": 37,
-      "by": "abrax3141",
-      "comments": 8,
-      "time": "2026-12-10 18:15"
+      "id": 50788801,
+      "title": "My bike was stolen. I tracked it down and got it back",
+      "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+      "score": 307,
+      "by": "duggan",
+      "comments": 370,
+      "time": "2026-12-06 22:56"
     }
   ]
 }
