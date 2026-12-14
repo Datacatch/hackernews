@@ -1,276 +1,276 @@
 {
-  "fetched_at": "2026-12-13T18:54:46.805476",
+  "fetched_at": "2026-12-14T20:33:28.424359",
   "count": 30,
   "stories": [
     {
-      "id": 50875702,
-      "title": "Apple's password reset is offline with error 503",
-      "url": "https://iforgot.apple.com/",
-      "score": 296,
-      "by": "sandebert",
-      "comments": 153,
-      "time": "2026-12-13 12:37"
+      "id": 50895017,
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "score": 425,
+      "by": "amima",
+      "comments": 379,
+      "time": "2026-12-14 19:02"
     },
     {
-      "id": 50876644,
-      "title": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot",
-      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-      "score": 190,
-      "by": "kotrys_bartas",
-      "comments": 97,
-      "time": "2026-12-13 14:14"
+      "id": 50889013,
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "score": 1548,
+      "by": "dares2573",
+      "comments": 685,
+      "time": "2026-12-14 12:40"
     },
     {
-      "id": 50876782,
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "score": 124,
-      "by": "thepirateface",
-      "comments": 23,
-      "time": "2026-12-13 14:26"
-    },
-    {
-      "id": 50876802,
-      "title": "First Steps on a New Server",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "score": 214,
-      "by": "dalvrosa",
-      "comments": 115,
-      "time": "2026-12-13 14:28"
-    },
-    {
-      "id": 50875205,
-      "title": "Engineered fabric cools skin by up to 12\u00b0C in extreme heat",
-      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-      "score": 176,
-      "by": "giuliomagnifico",
-      "comments": 70,
-      "time": "2026-12-13 11:30"
-    },
-    {
-      "id": 50874752,
-      "title": "Disappearing White Christmas",
-      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-      "score": 291,
-      "by": "hubraumhugo",
-      "comments": 161,
-      "time": "2026-12-13 10:33"
-    },
-    {
-      "id": 50872798,
-      "title": "Ask HN: What are you optimistic about?",
-      "url": "#",
-      "score": 489,
-      "by": "joddystreet",
-      "comments": 931,
-      "time": "2026-12-13 04:16"
-    },
-    {
-      "id": 50839509,
-      "title": "Lap: A Lisp Assembly Program for x86-64",
-      "url": "http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html",
-      "score": 36,
-      "by": "nemoniac",
-      "comments": 7,
-      "time": "2026-12-10 15:28"
-    },
-    {
-      "id": 50877748,
-      "title": "Rust Needs to Decentralize",
-      "url": "https://jyn.dev/rust-needs-to-decentralize/",
-      "score": 22,
-      "by": "emschwartz",
-      "comments": 2,
-      "time": "2026-12-13 15:46"
-    },
-    {
-      "id": 50812187,
-      "title": "An FSK radio on a tiny open-source chip",
-      "url": "https://zerotoasiccourse.com/fsk-radio/",
-      "score": 13,
-      "by": "hasheddan",
-      "comments": 0,
-      "time": "2026-12-08 18:20"
-    },
-    {
-      "id": 50876124,
-      "title": "Ask HN: Best Podcasts of 2026?",
-      "url": "#",
-      "score": 48,
-      "by": "adriancooney",
-      "comments": 69,
-      "time": "2026-12-13 13:22"
-    },
-    {
-      "id": 50870018,
-      "title": "I found re-used images in Alzheimer's papers",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
-      "score": 667,
-      "by": "momentmaker",
-      "comments": 304,
-      "time": "2026-12-12 21:44"
-    },
-    {
-      "id": 50809004,
-      "title": "Show HN: A mashup between array-oriented lang and Korean Hangul",
-      "url": "https://garo-lang.interjectedfuture.com/",
-      "score": 77,
-      "by": "iamwil",
-      "comments": 23,
-      "time": "2026-12-08 14:44"
-    },
-    {
-      "id": 50845823,
-      "title": "The history\u2013and pleasures\u2013of traveling and reading",
-      "url": "https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene/",
-      "score": 23,
-      "by": "lermontov",
-      "comments": 5,
-      "time": "2026-12-10 22:45"
-    },
-    {
-      "id": 50870672,
-      "title": "The extended Riemann hypothesis",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "score": 451,
-      "by": "pelican0",
-      "comments": 263,
-      "time": "2026-12-12 22:48"
-    },
-    {
-      "id": 50878719,
-      "title": "'The era of NDAs is over': Tech companies retrench under pressure",
-      "url": "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006",
-      "score": 43,
-      "by": "JumpCrisscross",
-      "comments": 19,
-      "time": "2026-12-13 17:06"
-    },
-    {
-      "id": 50873078,
-      "title": "Memory safe C and C++, checked at compile time",
-      "url": "https://safe-c-project.github.io/",
-      "score": 304,
-      "by": "rurban",
-      "comments": 203,
-      "time": "2026-12-13 05:21"
-    },
-    {
-      "id": 50869171,
-      "title": "Cat Petting Simulator",
-      "url": "https://pet-the-cat.pages.dev/",
-      "score": 459,
-      "by": "cainxinth",
-      "comments": 141,
-      "time": "2026-12-12 20:19"
-    },
-    {
-      "id": 50867875,
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "score": 603,
+      "id": 50893169,
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "score": 206,
       "by": "asdfologist",
-      "comments": 564,
-      "time": "2026-12-12 18:11"
+      "comments": 116,
+      "time": "2026-12-14 17:12"
     },
     {
-      "id": 50814615,
-      "title": "A patching playbook built from 500 merged fixes",
-      "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
-      "score": 64,
-      "by": "mikemo88",
-      "comments": 3,
-      "time": "2026-12-08 21:08"
+      "id": 50894458,
+      "title": "Permission received from Arm to keep running this site",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "score": 413,
+      "by": "tech234a",
+      "comments": 57,
+      "time": "2026-12-14 18:28"
     },
     {
-      "id": 50872883,
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-      "score": 173,
-      "by": "flotwig",
-      "comments": 23,
-      "time": "2026-12-13 04:34"
+      "id": 50893491,
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "score": 139,
+      "by": "bhrlady",
+      "comments": 15,
+      "time": "2026-12-14 17:30"
     },
     {
-      "id": 50805616,
-      "title": "The CertiRocq Verified Compiler",
-      "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
-      "score": 62,
-      "by": "dverlaeckt80",
-      "comments": 3,
-      "time": "2026-12-08 08:16"
+      "id": 50894248,
+      "title": "No home",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "score": 120,
+      "by": "mikhael",
+      "comments": 45,
+      "time": "2026-12-14 18:15"
     },
     {
-      "id": 50871407,
-      "title": "Installing PWA just became way easier",
-      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-      "score": 287,
-      "by": "sandromaglione",
-      "comments": 152,
-      "time": "2026-12-13 00:21"
+      "id": 50893962,
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "score": 121,
+      "by": "ohy",
+      "comments": 34,
+      "time": "2026-12-14 18:00"
     },
     {
-      "id": 50873458,
-      "title": "Oxford Handbooks",
-      "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
-      "score": 72,
-      "by": "vismit2000",
-      "comments": 47,
-      "time": "2026-12-13 06:54"
+      "id": 50891222,
+      "title": "Service Degradation on Microsoft 365",
+      "url": "https://status.cloud.microsoft/#2026-12-14",
+      "score": 202,
+      "by": "rmedaer",
+      "comments": 93,
+      "time": "2026-12-14 15:21"
     },
     {
-      "id": 50879332,
-      "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
-      "url": "#",
-      "score": 4,
-      "by": "robeotx",
-      "comments": 0,
-      "time": "2026-12-13 18:11"
+      "id": 50894740,
+      "title": "Simulating iOS and Android",
+      "url": "https://peachsim.com/why",
+      "score": 51,
+      "by": "nwienert",
+      "comments": 8,
+      "time": "2026-12-14 18:45"
     },
     {
-      "id": 50867196,
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
-      "score": 386,
-      "by": "coconutrandom",
-      "comments": 82,
-      "time": "2026-12-12 17:02"
+      "id": 50891739,
+      "title": "Launch HN: AgentJam (YC W25) \u2013 Allow your agent to speak to any agent on the web",
+      "url": "https://agentjam.com",
+      "score": 39,
+      "by": "4architmehta",
+      "comments": 24,
+      "time": "2026-12-14 15:50"
     },
     {
-      "id": 50861500,
-      "title": "How Diplomats See the World",
-      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "score": 852,
-      "by": "jdjxicndkso",
-      "comments": 201,
-      "time": "2026-12-12 01:09"
+      "id": 50893397,
+      "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "score": 84,
+      "by": "james_impliu",
+      "comments": 12,
+      "time": "2026-12-14 17:25"
     },
     {
-      "id": 50871717,
-      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-      "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-      "score": 131,
+      "id": 50889233,
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com",
+      "score": 429,
+      "by": "Atreiden",
+      "comments": 278,
+      "time": "2026-12-14 12:58"
+    },
+    {
+      "id": 50892628,
+      "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+      "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+      "score": 73,
       "by": "gmays",
-      "comments": 19,
-      "time": "2026-12-13 01:03"
+      "comments": 47,
+      "time": "2026-12-14 16:45"
     },
     {
-      "id": 50874099,
-      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
-      "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
-      "score": 56,
-      "by": "f00dball",
+      "id": 50888073,
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "score": 421,
+      "by": "paulgdp",
+      "comments": 179,
+      "time": "2026-12-14 10:40"
+    },
+    {
+      "id": 50855993,
+      "title": "Generating Images Without Neural Networks: A Probabilistic Approach",
+      "url": "https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69",
+      "score": 24,
+      "by": "relaxyoureloved",
+      "comments": 2,
+      "time": "2026-12-11 17:14"
+    },
+    {
+      "id": 50830528,
+      "title": "The Strange 18-Century Moral Panic over Reading Novels",
+      "url": "https://www.openculture.com/2026/12/when-a-reading-plague-swept-across-18th-century-europe.html",
+      "score": 39,
+      "by": "bookofjoe",
+      "comments": 31,
+      "time": "2026-12-09 23:06"
+    },
+    {
+      "id": 50896194,
+      "title": "Ant Colony Simulation",
+      "url": "https://antcolonysimulation.com/",
+      "score": 5,
+      "by": "mutexkid",
       "comments": 0,
-      "time": "2026-12-13 08:54"
+      "time": "2026-12-14 20:04"
     },
     {
-      "id": 50870982,
-      "title": "Why JRR Tolkien never goes out of date",
-      "url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
-      "score": 148,
-      "by": "andsoitis",
-      "comments": 338,
-      "time": "2026-12-12 23:24"
+      "id": 50890140,
+      "title": "GPUI Kit 1.0",
+      "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+      "score": 139,
+      "by": "twoquestions",
+      "comments": 34,
+      "time": "2026-12-14 14:04"
+    },
+    {
+      "id": 50867840,
+      "title": "An offline computer fed through a webcam data diode",
+      "url": "https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html",
+      "score": 12,
+      "by": "dverlaeckt80",
+      "comments": 0,
+      "time": "2026-12-12 18:08"
+    },
+    {
+      "id": 50895210,
+      "title": "I got hacked and now treat local security with more care",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "score": 11,
+      "by": "MrLokans",
+      "comments": 3,
+      "time": "2026-12-14 19:14"
+    },
+    {
+      "id": 50892409,
+      "title": "Tell Congress: No ID Checks for Open Models",
+      "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+      "score": 225,
+      "by": "bilsbie",
+      "comments": 36,
+      "time": "2026-12-14 16:32"
+    },
+    {
+      "id": 50890044,
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "score": 123,
+      "by": "adamisnotroman",
+      "comments": 46,
+      "time": "2026-12-14 13:59"
+    },
+    {
+      "id": 50888574,
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "score": 1525,
+      "by": "tadhglewis",
+      "comments": 235,
+      "time": "2026-12-14 11:52"
+    },
+    {
+      "id": 50890881,
+      "title": "Force People to Form Models",
+      "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
+      "score": 58,
+      "by": "surprisetalk",
+      "comments": 27,
+      "time": "2026-12-14 15:00"
+    },
+    {
+      "id": 50890715,
+      "title": "An O(N) implicit representation for the Koch Snowflake",
+      "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
+      "score": 56,
+      "by": "mkeeter",
+      "comments": 2,
+      "time": "2026-12-14 14:47"
+    },
+    {
+      "id": 50893372,
+      "title": "3M open-weight models, and what's inside one",
+      "url": "https://ngrok.com/blog/open-weight-models",
+      "score": 34,
+      "by": "notfried",
+      "comments": 11,
+      "time": "2026-12-14 17:23"
+    },
+    {
+      "id": 50891531,
+      "title": "Recalculating How We Use WebAssembly",
+      "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+      "score": 74,
+      "by": "magoghm",
+      "comments": 38,
+      "time": "2026-12-14 15:39"
+    },
+    {
+      "id": 50890747,
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "#",
+      "score": 423,
+      "by": "JacquesLRB",
+      "comments": 526,
+      "time": "2026-12-14 14:50"
+    },
+    {
+      "id": 50891170,
+      "title": "Show HN: Pomar \u2013 Small, fast compiling, system programming language",
+      "url": "https://bbodi.github.io/pomarlang/",
+      "score": 43,
+      "by": "bbodi",
+      "comments": 54,
+      "time": "2026-12-14 15:18"
+    },
+    {
+      "id": 50895783,
+      "title": "The Grateful Dead's long spiritual trip",
+      "url": "https://blog.oup.com/2026/12/the-grateful-deads-long-strange-spiritual-trip-playlist/",
+      "score": 5,
+      "by": "jruohonen",
+      "comments": 0,
+      "time": "2026-12-14 19:42"
     }
   ]
 }
