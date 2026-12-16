@@ -1,276 +1,276 @@
 {
-  "fetched_at": "2026-12-14T20:33:28.424359",
+  "fetched_at": "2026-12-16T00:06:22.693025",
   "count": 30,
   "stories": [
     {
-      "id": 50895017,
-      "title": "Skydive",
-      "url": "https://openai.com/index/meet-skydive/",
-      "score": 425,
-      "by": "amima",
-      "comments": 379,
-      "time": "2026-12-14 19:02"
+      "id": 50906571,
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "score": 1658,
+      "by": "edent",
+      "comments": 834,
+      "time": "2026-12-15 16:03"
     },
     {
-      "id": 50889013,
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "score": 1548,
-      "by": "dares2573",
-      "comments": 685,
-      "time": "2026-12-14 12:40"
+      "id": 50910525,
+      "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "score": 254,
+      "by": "sklargh",
+      "comments": 82,
+      "time": "2026-12-15 20:48"
     },
     {
-      "id": 50893169,
-      "title": "Gemini Agent",
-      "url": "https://gemini.google/overview/agent/",
-      "score": 206,
-      "by": "asdfologist",
-      "comments": 116,
-      "time": "2026-12-14 17:12"
+      "id": 50909348,
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "score": 496,
+      "by": "aghuang",
+      "comments": 185,
+      "time": "2026-12-15 19:14"
     },
     {
-      "id": 50894458,
-      "title": "Permission received from Arm to keep running this site",
-      "url": "https://arm.jonpalmisc.com/?date=20261214",
-      "score": 413,
-      "by": "tech234a",
-      "comments": 57,
-      "time": "2026-12-14 18:28"
+      "id": 50911482,
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "score": 87,
+      "by": "ravenical",
+      "comments": 37,
+      "time": "2026-12-15 22:07"
     },
     {
-      "id": 50893491,
-      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-      "score": 139,
-      "by": "bhrlady",
-      "comments": 15,
-      "time": "2026-12-14 17:30"
-    },
-    {
-      "id": 50894248,
-      "title": "No home",
-      "url": "https://ethanmarcotte.com/wrote/no-home/",
-      "score": 120,
-      "by": "mikhael",
-      "comments": 45,
-      "time": "2026-12-14 18:15"
-    },
-    {
-      "id": 50893962,
-      "title": "I cut GTA Online loading times by 70% (2021)",
-      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-      "score": 121,
-      "by": "ohy",
-      "comments": 34,
-      "time": "2026-12-14 18:00"
-    },
-    {
-      "id": 50891222,
-      "title": "Service Degradation on Microsoft 365",
-      "url": "https://status.cloud.microsoft/#2026-12-14",
-      "score": 202,
-      "by": "rmedaer",
-      "comments": 93,
-      "time": "2026-12-14 15:21"
-    },
-    {
-      "id": 50894740,
-      "title": "Simulating iOS and Android",
-      "url": "https://peachsim.com/why",
-      "score": 51,
-      "by": "nwienert",
-      "comments": 8,
-      "time": "2026-12-14 18:45"
-    },
-    {
-      "id": 50891739,
-      "title": "Launch HN: AgentJam (YC W25) \u2013 Allow your agent to speak to any agent on the web",
-      "url": "https://agentjam.com",
-      "score": 39,
-      "by": "4architmehta",
-      "comments": 24,
-      "time": "2026-12-14 15:50"
-    },
-    {
-      "id": 50893397,
-      "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
-      "url": "https://github.com/gradiated/grad",
-      "score": 84,
-      "by": "james_impliu",
-      "comments": 12,
-      "time": "2026-12-14 17:25"
-    },
-    {
-      "id": 50889233,
-      "title": "HashiCorp HCP Terraform is still down after the weekend",
-      "url": "https://status.hashicorp.com",
-      "score": 429,
-      "by": "Atreiden",
-      "comments": 278,
-      "time": "2026-12-14 12:58"
-    },
-    {
-      "id": 50892628,
-      "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
-      "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
-      "score": 73,
-      "by": "gmays",
-      "comments": 47,
-      "time": "2026-12-14 16:45"
-    },
-    {
-      "id": 50888073,
-      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-      "score": 421,
-      "by": "paulgdp",
-      "comments": 179,
-      "time": "2026-12-14 10:40"
-    },
-    {
-      "id": 50855993,
-      "title": "Generating Images Without Neural Networks: A Probabilistic Approach",
-      "url": "https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69",
-      "score": 24,
-      "by": "relaxyoureloved",
-      "comments": 2,
-      "time": "2026-12-11 17:14"
-    },
-    {
-      "id": 50830528,
-      "title": "The Strange 18-Century Moral Panic over Reading Novels",
-      "url": "https://www.openculture.com/2026/12/when-a-reading-plague-swept-across-18th-century-europe.html",
-      "score": 39,
-      "by": "bookofjoe",
-      "comments": 31,
-      "time": "2026-12-09 23:06"
-    },
-    {
-      "id": 50896194,
-      "title": "Ant Colony Simulation",
-      "url": "https://antcolonysimulation.com/",
-      "score": 5,
-      "by": "mutexkid",
-      "comments": 0,
-      "time": "2026-12-14 20:04"
-    },
-    {
-      "id": 50890140,
-      "title": "GPUI Kit 1.0",
-      "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
-      "score": 139,
-      "by": "twoquestions",
-      "comments": 34,
-      "time": "2026-12-14 14:04"
-    },
-    {
-      "id": 50867840,
-      "title": "An offline computer fed through a webcam data diode",
-      "url": "https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html",
-      "score": 12,
-      "by": "dverlaeckt80",
-      "comments": 0,
-      "time": "2026-12-12 18:08"
-    },
-    {
-      "id": 50895210,
-      "title": "I got hacked and now treat local security with more care",
-      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-      "score": 11,
-      "by": "MrLokans",
-      "comments": 3,
-      "time": "2026-12-14 19:14"
-    },
-    {
-      "id": 50892409,
-      "title": "Tell Congress: No ID Checks for Open Models",
-      "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
-      "score": 225,
-      "by": "bilsbie",
-      "comments": 36,
-      "time": "2026-12-14 16:32"
-    },
-    {
-      "id": 50890044,
-      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "score": 123,
-      "by": "adamisnotroman",
-      "comments": 46,
-      "time": "2026-12-14 13:59"
-    },
-    {
-      "id": 50888574,
-      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-      "score": 1525,
-      "by": "tadhglewis",
-      "comments": 235,
-      "time": "2026-12-14 11:52"
-    },
-    {
-      "id": 50890881,
-      "title": "Force People to Form Models",
-      "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
-      "score": 58,
-      "by": "surprisetalk",
-      "comments": 27,
-      "time": "2026-12-14 15:00"
-    },
-    {
-      "id": 50890715,
-      "title": "An O(N) implicit representation for the Koch Snowflake",
-      "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
-      "score": 56,
-      "by": "mkeeter",
-      "comments": 2,
-      "time": "2026-12-14 14:47"
-    },
-    {
-      "id": 50893372,
-      "title": "3M open-weight models, and what's inside one",
-      "url": "https://ngrok.com/blog/open-weight-models",
-      "score": 34,
-      "by": "notfried",
-      "comments": 11,
-      "time": "2026-12-14 17:23"
-    },
-    {
-      "id": 50891531,
-      "title": "Recalculating How We Use WebAssembly",
-      "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
-      "score": 74,
-      "by": "magoghm",
-      "comments": 38,
-      "time": "2026-12-14 15:39"
-    },
-    {
-      "id": 50890747,
-      "title": "Ask HN: How do you deal with AI anxiety?",
+      "id": 50905886,
+      "title": "Show HN: Dedalus Machines \u2013 Putting the E back in EC2",
       "url": "#",
-      "score": 423,
-      "by": "JacquesLRB",
-      "comments": 526,
-      "time": "2026-12-14 14:50"
+      "score": 76,
+      "by": "windsor",
+      "comments": 37,
+      "time": "2026-12-15 15:10"
     },
     {
-      "id": 50891170,
-      "title": "Show HN: Pomar \u2013 Small, fast compiling, system programming language",
-      "url": "https://bbodi.github.io/pomarlang/",
-      "score": 43,
-      "by": "bbodi",
-      "comments": 54,
-      "time": "2026-12-14 15:18"
+      "id": 50906074,
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "#",
+      "score": 542,
+      "by": "akapadia4",
+      "comments": 397,
+      "time": "2026-12-15 15:26"
     },
     {
-      "id": 50895783,
-      "title": "The Grateful Dead's long spiritual trip",
-      "url": "https://blog.oup.com/2026/12/the-grateful-deads-long-strange-spiritual-trip-playlist/",
-      "score": 5,
-      "by": "jruohonen",
+      "id": 50907779,
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "score": 133,
+      "by": "rfgplk",
+      "comments": 33,
+      "time": "2026-12-15 17:26"
+    },
+    {
+      "id": 50870960,
+      "title": "Historic England's Vanishing Archive",
+      "url": "https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html",
+      "score": 33,
+      "by": "e5jh",
       "comments": 0,
-      "time": "2026-12-14 19:42"
+      "time": "2026-12-12 23:22"
+    },
+    {
+      "id": 50905666,
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "score": 293,
+      "by": "technics256",
+      "comments": 96,
+      "time": "2026-12-15 14:53"
+    },
+    {
+      "id": 50906767,
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "score": 155,
+      "by": "jo3_l",
+      "comments": 96,
+      "time": "2026-12-15 16:19"
+    },
+    {
+      "id": 50910904,
+      "title": "Statement on Blacklight Findings",
+      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "score": 33,
+      "by": "nradov",
+      "comments": 4,
+      "time": "2026-12-15 21:21"
+    },
+    {
+      "id": 50906148,
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "url": "https://github.com/tenderlove/zruby",
+      "score": 186,
+      "by": "ksec",
+      "comments": 32,
+      "time": "2026-12-15 15:31"
+    },
+    {
+      "id": 50908326,
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "url": "#",
+      "score": 198,
+      "by": "ex-aws-dude",
+      "comments": 192,
+      "time": "2026-12-15 18:02"
+    },
+    {
+      "id": 50910683,
+      "title": "Ask HN: Is Hacker News getting slower?",
+      "url": "#",
+      "score": 159,
+      "by": "ijidak",
+      "comments": 88,
+      "time": "2026-12-15 21:02"
+    },
+    {
+      "id": 50877143,
+      "title": "I found a bird in Gaussian primes",
+      "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
+      "score": 59,
+      "by": "garyrob",
+      "comments": 8,
+      "time": "2026-12-13 14:57"
+    },
+    {
+      "id": 50910359,
+      "title": "Cornell-born detector that sees atoms now on the market",
+      "url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
+      "score": 32,
+      "by": "PaulHoule",
+      "comments": 7,
+      "time": "2026-12-15 20:34"
+    },
+    {
+      "id": 50878118,
+      "title": "The Delian-Hyperborean Mythos (2023)",
+      "url": "https://storymaps.arcgis.com/stories/b946e7c8e0a94ba0b676168030527ea5",
+      "score": 8,
+      "by": "bryanrasmussen",
+      "comments": 0,
+      "time": "2026-12-13 16:16"
+    },
+    {
+      "id": 50903585,
+      "title": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "score": 508,
+      "by": "goatley",
+      "comments": 332,
+      "time": "2026-12-15 11:35"
+    },
+    {
+      "id": 50909809,
+      "title": "Pwned Rewind",
+      "url": "https://rewind.haveibeenpwned.com/",
+      "score": 61,
+      "by": "weinzierl",
+      "comments": 20,
+      "time": "2026-12-15 19:52"
+    },
+    {
+      "id": 50901760,
+      "title": "Why scientists can't recreate the sound of Stradivarius violins",
+      "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+      "score": 63,
+      "by": "1659447091",
+      "comments": 108,
+      "time": "2026-12-15 06:54"
+    },
+    {
+      "id": 50906969,
+      "title": "Sprites 2",
+      "url": "https://docs.fly.io/sprites/sprites-2/overview",
+      "score": 99,
+      "by": "tosh",
+      "comments": 56,
+      "time": "2026-12-15 16:32"
+    },
+    {
+      "id": 50872035,
+      "title": "Owl attacks persist outside Boston, despite capture of top suspect",
+      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "score": 131,
+      "by": "bookofjoe",
+      "comments": 94,
+      "time": "2026-12-13 01:53"
+    },
+    {
+      "id": 50905672,
+      "title": "This Weight Does Not Spark Joy",
+      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+      "score": 106,
+      "by": "hasheddan",
+      "comments": 15,
+      "time": "2026-12-15 14:54"
+    },
+    {
+      "id": 50907564,
+      "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+      "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
+      "score": 53,
+      "by": "unknownhad",
+      "comments": 35,
+      "time": "2026-12-15 17:11"
+    },
+    {
+      "id": 50870037,
+      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+      "score": 167,
+      "by": "1659447091",
+      "comments": 68,
+      "time": "2026-12-12 21:46"
+    },
+    {
+      "id": 50906026,
+      "title": "Show HN: AMDA \u2013 Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "url": "https://github.com/cleett/amda",
+      "score": 66,
+      "by": "cleett",
+      "comments": 12,
+      "time": "2026-12-15 15:21"
+    },
+    {
+      "id": 50905922,
+      "title": "Browser in the Agent API",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "score": 87,
+      "by": "gmays",
+      "comments": 53,
+      "time": "2026-12-15 15:13"
+    },
+    {
+      "id": 50906326,
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "url": "https://arxiv.org/abs/2612.19018",
+      "score": 52,
+      "by": "donk8r",
+      "comments": 3,
+      "time": "2026-12-15 15:44"
+    },
+    {
+      "id": 50907117,
+      "title": "Kyber \u2013 An OSS in-database reactivity engine for live queries in Postgres",
+      "url": "https://kybersql.com/whitepaper",
+      "score": 51,
+      "by": "colinmcd",
+      "comments": 16,
+      "time": "2026-12-15 16:42"
+    },
+    {
+      "id": 50906936,
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "score": 140,
+      "by": "polyrand",
+      "comments": 93,
+      "time": "2026-12-15 16:30"
     }
   ]
 }
