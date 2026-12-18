@@ -1,276 +1,276 @@
 {
-  "fetched_at": "2026-12-17T10:50:43.504548",
+  "fetched_at": "2026-12-18T10:24:23.104510",
   "count": 30,
   "stories": [
     {
-      "id": 50927980,
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "url": "#",
-      "score": 1640,
-      "by": "slopinthebag",
-      "comments": 628,
-      "time": "2026-12-16 23:44"
+      "id": 50947153,
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
+      "score": 377,
+      "by": "so-cal-schemer",
+      "comments": 113,
+      "time": "2026-12-18 04:55"
     },
     {
-      "id": 50924202,
-      "title": "The end of Anna's Archive",
-      "url": "https://annas-archive.gl/",
-      "score": 3281,
-      "by": "jarboot",
-      "comments": 780,
-      "time": "2026-12-16 18:58"
+      "id": 50947421,
+      "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "score": 229,
+      "by": "goodburb",
+      "comments": 65,
+      "time": "2026-12-18 05:40"
+    },
+    {
+      "id": 50940325,
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "score": 1377,
+      "by": "terramex",
+      "comments": 343,
+      "time": "2026-12-17 18:33"
+    },
+    {
+      "id": 50948647,
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "score": 31,
+      "by": "matt_d",
+      "comments": 9,
+      "time": "2026-12-18 08:44"
+    },
+    {
+      "id": 50936183,
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "score": 1502,
+      "by": "laurex",
+      "comments": 419,
+      "time": "2026-12-17 14:24"
+    },
+    {
+      "id": 50947359,
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "score": 108,
+      "by": "bigwhite",
+      "comments": 55,
+      "time": "2026-12-18 05:30"
+    },
+    {
+      "id": 50948271,
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "url": "https://arxiv.org/abs/2612.28743",
+      "score": 37,
+      "by": "50kIters",
+      "comments": 28,
+      "time": "2026-12-18 07:55"
+    },
+    {
+      "id": 50924121,
+      "title": "Internet Friends",
+      "url": "https://xkcd.com/3338/",
+      "score": 2878,
+      "by": "bergie",
+      "comments": 588,
+      "time": "2026-12-16 18:53"
+    },
+    {
+      "id": 50931799,
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "score": 314,
+      "by": "nreece",
+      "comments": 135,
+      "time": "2026-12-17 06:42"
+    },
+    {
+      "id": 50936753,
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "score": 936,
+      "by": "wondersky",
+      "comments": 545,
+      "time": "2026-12-17 15:01"
+    },
+    {
+      "id": 50942394,
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "score": 382,
+      "by": "mahmoudimus",
+      "comments": 112,
+      "time": "2026-12-17 20:44"
+    },
+    {
+      "id": 50946331,
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "score": 100,
+      "by": "matt_d",
+      "comments": 25,
+      "time": "2026-12-18 02:53"
+    },
+    {
+      "id": 50939439,
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "score": 478,
+      "by": "mkmk",
+      "comments": 235,
+      "time": "2026-12-17 17:43"
+    },
+    {
+      "id": 50942178,
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "score": 359,
+      "by": "toomuchtodo",
+      "comments": 46,
+      "time": "2026-12-17 20:30"
+    },
+    {
+      "id": 50930817,
+      "title": "Unshredding the Epstein Files",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "score": 681,
+      "by": "dvrp",
+      "comments": 247,
+      "time": "2026-12-17 04:44"
+    },
+    {
+      "id": 50946561,
+      "title": "My first hardware project in Shenzhen",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "score": 87,
+      "by": "meixg",
+      "comments": 29,
+      "time": "2026-12-18 03:26"
+    },
+    {
+      "id": 50946994,
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "url": "https://www.gr.inc/releases/relic",
+      "score": 60,
+      "by": "Philpax",
+      "comments": 24,
+      "time": "2026-12-18 04:32"
+    },
+    {
+      "id": 50944080,
+      "title": "Pangram Bounty Claimed",
+      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+      "score": 227,
+      "by": "Philpax",
+      "comments": 170,
+      "time": "2026-12-17 22:46"
+    },
+    {
+      "id": 50948607,
+      "title": "I almost got banned from Hacker News (2022)",
+      "url": "https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/",
+      "score": 11,
+      "by": "frostbyte64",
+      "comments": 6,
+      "time": "2026-12-18 08:39"
+    },
+    {
+      "id": 50938868,
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "score": 596,
+      "by": "acossta",
+      "comments": 353,
+      "time": "2026-12-17 17:05"
+    },
+    {
+      "id": 50948678,
+      "title": "Show HN: Fredrin.com \u2013 The Multiplayer Software Factory",
+      "url": "https://www.fredrin.com",
+      "score": 14,
+      "by": "jaequery",
+      "comments": 9,
+      "time": "2026-12-18 08:48"
+    },
+    {
+      "id": 50934614,
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+      "score": 376,
+      "by": "hcaz",
+      "comments": 431,
+      "time": "2026-12-17 12:12"
     },
     {
       "id": 50925154,
       "title": "Own Your Phone",
       "url": "https://www.ownyourphone.org/",
-      "score": 1286,
+      "score": 1832,
       "by": "todsacerdoti",
-      "comments": 338,
+      "comments": 518,
       "time": "2026-12-16 19:58"
     },
     {
-      "id": 50932572,
-      "title": "Our buildings have grown uglier",
-      "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
-      "score": 67,
-      "by": "ersinesen",
-      "comments": 52,
-      "time": "2026-12-17 08:09"
+      "id": 50945279,
+      "title": "Mathocalypse Tracker",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "score": 158,
+      "by": "frozenseven",
+      "comments": 118,
+      "time": "2026-12-18 00:33"
     },
     {
-      "id": 50877720,
-      "title": "2027 is prime year",
-      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
-      "score": 107,
-      "by": "antononcube",
-      "comments": 23,
-      "time": "2026-12-13 15:43"
+      "id": 50945268,
+      "title": "\u03a01: Expanding the Horizon of Physical Autonomy",
+      "url": "https://www.pi.website/blog/pi1",
+      "score": 112,
+      "by": "juxtaposicion",
+      "comments": 41,
+      "time": "2026-12-18 00:32"
     },
     {
-      "id": 50933107,
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "id": 50946046,
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "url": "https://github.com/tczajka/slow-sort",
+      "score": 69,
+      "by": "madars",
+      "comments": 28,
+      "time": "2026-12-18 02:14"
+    },
+    {
+      "id": 50935913,
+      "title": "BX3D Engine for NES",
+      "url": "https://www.bxfoundry.com/bx3d/",
+      "score": 196,
+      "by": "npongratz",
+      "comments": 29,
+      "time": "2026-12-17 14:05"
+    },
+    {
+      "id": 50936177,
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
       "url": "#",
-      "score": 53,
-      "by": "busssard",
-      "comments": 18,
-      "time": "2026-12-17 09:18"
+      "score": 715,
+      "by": "natezwe",
+      "comments": 286,
+      "time": "2026-12-17 14:24"
     },
     {
-      "id": 50928210,
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "score": 445,
-      "by": "MarcScott",
-      "comments": 164,
-      "time": "2026-12-17 00:04"
+      "id": 50928360,
+      "title": "Google Search now forcing login after 30 results",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "score": 500,
+      "by": "ihuman",
+      "comments": 285,
+      "time": "2026-12-17 00:17"
     },
     {
-      "id": 50926931,
-      "title": "Windscribe Is Leaving Canada",
-      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-      "score": 466,
-      "by": "sdko",
-      "comments": 75,
-      "time": "2026-12-16 22:05"
-    },
-    {
-      "id": 50866380,
-      "title": "Typography of Neon Genesis Evangelion (2019)",
-      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
-      "score": 84,
-      "by": "Ariarule",
-      "comments": 8,
-      "time": "2026-12-12 15:31"
-    },
-    {
-      "id": 50933620,
-      "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
-      "url": "#",
-      "score": 15,
-      "by": "bibabaloo",
-      "comments": 12,
-      "time": "2026-12-17 10:19"
-    },
-    {
-      "id": 50900902,
-      "title": "FreeBSD 15.2",
-      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
-      "score": 113,
-      "by": "kev009",
-      "comments": 34,
-      "time": "2026-12-15 04:20"
-    },
-    {
-      "id": 50928992,
-      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-      "score": 195,
-      "by": "wondersky",
-      "comments": 40,
-      "time": "2026-12-17 01:12"
-    },
-    {
-      "id": 50924548,
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "score": 483,
-      "by": "MrFinch",
-      "comments": 133,
-      "time": "2026-12-16 19:19"
-    },
-    {
-      "id": 50925121,
-      "title": "Upcoming Critical PHP Security Release",
-      "url": "https://www.php.net/archive/2026.php",
-      "score": 290,
-      "by": "xd",
-      "comments": 176,
-      "time": "2026-12-16 19:56"
-    },
-    {
-      "id": 50927560,
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "score": 313,
-      "by": "pmandelstein",
-      "comments": 78,
-      "time": "2026-12-16 23:02"
-    },
-    {
-      "id": 50923985,
-      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-      "score": 369,
-      "by": "wondersky",
-      "comments": 90,
-      "time": "2026-12-16 18:45"
-    },
-    {
-      "id": 50901811,
-      "title": "Bach and the Musical M\u00f6bius Strip",
-      "url": "https://plus.maths.org/topology-music-m-bius-strip",
-      "score": 22,
-      "by": "vismit2000",
-      "comments": 6,
-      "time": "2026-12-15 07:01"
-    },
-    {
-      "id": 50921804,
-      "title": "AI undermines decades of research on effective problem solving",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "score": 524,
-      "by": "eigenBasis",
-      "comments": 216,
-      "time": "2026-12-16 16:23"
-    },
-    {
-      "id": 50925298,
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "score": 322,
-      "by": "acossta",
-      "comments": 119,
-      "time": "2026-12-16 20:07"
-    },
-    {
-      "id": 50902412,
-      "title": "Map a drifting tape tempo onto the REAPER grid",
-      "url": "https://frogwizard.bearblog.dev/reaper-tape-tempo-map/",
-      "score": 4,
-      "by": "HermanMartinus",
-      "comments": 0,
-      "time": "2026-12-15 08:42"
-    },
-    {
-      "id": 50920167,
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "score": 481,
-      "by": "frizlab",
-      "comments": 233,
-      "time": "2026-12-16 14:29"
-    },
-    {
-      "id": 50920909,
-      "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
-      "score": 526,
-      "by": "alfanick",
-      "comments": 136,
-      "time": "2026-12-16 15:19"
-    },
-    {
-      "id": 50929378,
-      "title": "A woman buried in France 23k years ago carried Siberian DNA",
-      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
-      "score": 92,
-      "by": "zeristor",
-      "comments": 31,
-      "time": "2026-12-17 01:49"
-    },
-    {
-      "id": 50921788,
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "score": 505,
-      "by": "deroe",
-      "comments": 374,
-      "time": "2026-12-16 16:22"
-    },
-    {
-      "id": 50925648,
-      "title": "Muse Ember 1.1",
-      "url": "https://dev.meta.ai/models/muse-ember",
-      "score": 190,
-      "by": "nthypes",
-      "comments": 82,
-      "time": "2026-12-16 20:31"
-    },
-    {
-      "id": 50921498,
-      "title": "What's using all my System Data on iOS?",
-      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
-      "score": 222,
-      "by": "skimberk1",
-      "comments": 72,
-      "time": "2026-12-16 16:00"
-    },
-    {
-      "id": 50925118,
-      "title": "Xorg-Server 26.1.0",
-      "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-      "score": 192,
-      "by": "marmight",
-      "comments": 126,
-      "time": "2026-12-16 19:55"
-    },
-    {
-      "id": 50873453,
-      "title": "An Olive Harvest in England",
-      "url": "https://www.ft.com/content/534dc788-c4c5-4c9e-955c-afc022a756f9",
-      "score": 9,
-      "by": "helsinkiandrew",
-      "comments": 6,
-      "time": "2026-12-13 06:53"
-    },
-    {
-      "id": 50867238,
-      "title": "One of the largest crab aggregations ever recorded [video]",
-      "url": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
-      "score": 95,
-      "by": "neom",
-      "comments": 24,
-      "time": "2026-12-12 17:07"
-    },
-    {
-      "id": 50921547,
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "score": 710,
-      "by": "acossta",
-      "comments": 323,
-      "time": "2026-12-16 16:03"
+      "id": 50926093,
+      "title": "Evolving a Coding Font for Astigmatism",
+      "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+      "score": 244,
+      "by": "evakhoury",
+      "comments": 63,
+      "time": "2026-12-16 21:03"
     }
   ]
 }
