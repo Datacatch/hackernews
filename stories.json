@@ -1,276 +1,276 @@
 {
-  "fetched_at": "2026-12-24T11:15:04.530951",
+  "fetched_at": "2026-12-25T11:23:50.079772",
   "count": 30,
   "stories": [
     {
-      "id": 51033885,
-      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "url": "https://www.fermionresearch.com/research/neutrino-2/",
-      "score": 380,
-      "by": "thrtythreeforty",
-      "comments": 174,
-      "time": "2026-12-24 06:01"
+      "id": 51027595,
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "score": 1623,
+      "by": "jorispeeters",
+      "comments": 569,
+      "time": "2026-12-23 19:17"
+    },
+    {
+      "id": 51046440,
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "score": 730,
+      "by": "pr337h4m",
+      "comments": 242,
+      "time": "2026-12-25 05:34"
+    },
+    {
+      "id": 50991550,
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "score": 1139,
+      "by": "abalashov",
+      "comments": 156,
+      "time": "2026-12-21 14:59"
+    },
+    {
+      "id": 51045612,
+      "title": "What's New in Ruby 4.1",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "score": 182,
+      "by": "nithinbekal",
+      "comments": 67,
+      "time": "2026-12-25 02:58"
+    },
+    {
+      "id": 51041924,
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "score": 573,
+      "by": "amlweems",
+      "comments": 194,
+      "time": "2026-12-24 19:48"
+    },
+    {
+      "id": 51043148,
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "score": 337,
+      "by": "tech234a",
+      "comments": 98,
+      "time": "2026-12-24 21:42"
+    },
+    {
+      "id": 51046821,
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "url": "https://regolith-desktop.com/",
+      "score": 43,
+      "by": "kermatt",
+      "comments": 14,
+      "time": "2026-12-25 06:44"
+    },
+    {
+      "id": 51039205,
+      "title": "Tell HN: Merry Christmas",
+      "url": "#",
+      "score": 1383,
+      "by": "Bluestein",
+      "comments": 411,
+      "time": "2026-12-24 15:58"
+    },
+    {
+      "id": 51036098,
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "score": 872,
+      "by": "jacquesm",
+      "comments": 1091,
+      "time": "2026-12-24 11:23"
+    },
+    {
+      "id": 51046539,
+      "title": "Evenlab, a new color space",
+      "url": "https://meetevenlab.vercel.app/",
+      "score": 56,
+      "by": "hn-aarvin",
+      "comments": 17,
+      "time": "2026-12-25 05:54"
+    },
+    {
+      "id": 51045551,
+      "title": "Zerotier Data Security Incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "score": 123,
+      "by": "deepspace",
+      "comments": 54,
+      "time": "2026-12-25 02:49"
+    },
+    {
+      "id": 51039008,
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "score": 505,
+      "by": "trollied",
+      "comments": 232,
+      "time": "2026-12-24 15:42"
+    },
+    {
+      "id": 51045657,
+      "title": "Anacron was backdoored, what now",
+      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "score": 91,
+      "by": "todsacerdoti",
+      "comments": 62,
+      "time": "2026-12-25 03:05"
+    },
+    {
+      "id": 51046929,
+      "title": "CollectWise (YC F24) Is Hiring",
+      "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+      "score": 1,
+      "by": "OBrien_1107",
+      "comments": 0,
+      "time": "2026-12-25 07:01"
     },
     {
       "id": 51025885,
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
-      "score": 1153,
+      "score": 1392,
       "by": "samwho",
-      "comments": 153,
+      "comments": 166,
       "time": "2026-12-23 17:13"
     },
     {
-      "id": 51034783,
-      "title": "Samsung moves SmartThings API access behind paywall",
-      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-      "score": 53,
-      "by": "mnkypete",
-      "comments": 15,
-      "time": "2026-12-24 08:12"
+      "id": 51030842,
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "score": 278,
+      "by": "paulpauper",
+      "comments": 472,
+      "time": "2026-12-23 23:50"
     },
     {
-      "id": 50999769,
-      "title": "We are entering the software singularity",
-      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "score": 739,
-      "by": "carnevalem",
-      "comments": 1063,
-      "time": "2026-12-22 00:22"
+      "id": 51040075,
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "score": 264,
+      "by": "Jimmc414",
+      "comments": 126,
+      "time": "2026-12-24 17:05"
     },
     {
-      "id": 51011477,
-      "title": "New Inkling Interaction Model",
-      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
-      "score": 93,
-      "by": "maxall4",
-      "comments": 15,
-      "time": "2026-12-22 19:03"
+      "id": 51028723,
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "score": 183,
+      "by": "toomuchtodo",
+      "comments": 92,
+      "time": "2026-12-23 20:50"
     },
     {
-      "id": 51010247,
-      "title": "The PalmPilot was a software wonderland\u2013no app store required",
-      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
-      "score": 167,
-      "by": "rbanffy",
-      "comments": 111,
-      "time": "2026-12-22 17:40"
+      "id": 51032936,
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "score": 187,
+      "by": "abixb",
+      "comments": 89,
+      "time": "2026-12-24 03:58"
     },
     {
-      "id": 51035653,
-      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-      "score": 19,
-      "by": "giuliomagnifico",
-      "comments": 7,
-      "time": "2026-12-24 10:20"
+      "id": 51042528,
+      "title": "Roc is sans-io",
+      "url": "https://arjunbajaj.com/roc-is-sans-io/",
+      "score": 149,
+      "by": "arjunbajaj",
+      "comments": 32,
+      "time": "2026-12-24 20:40"
     },
     {
-      "id": 51030851,
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "url": "https://devin.ai/blog/neon-vs-opus",
-      "score": 372,
-      "by": "gmays",
-      "comments": 124,
-      "time": "2026-12-23 23:51"
+      "id": 51028540,
+      "title": "Show HN: Say Sans \u2013 see how English sounds",
+      "url": "https://adam.am/saysans/",
+      "score": 236,
+      "by": "adammiribyan",
+      "comments": 125,
+      "time": "2026-12-23 20:34"
     },
     {
-      "id": 51014394,
-      "title": "Ugly (But Fast) Dot Product",
-      "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
-      "score": 54,
-      "by": "goshtasb",
-      "comments": 8,
-      "time": "2026-12-22 21:57"
+      "id": 51035762,
+      "title": "I built a live commentator for my kids' table hockey game",
+      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+      "score": 170,
+      "by": "Brajeshwar",
+      "comments": 26,
+      "time": "2026-12-24 10:33"
     },
     {
-      "id": 51026332,
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "score": 449,
-      "by": "hubraumhugo",
-      "comments": 203,
-      "time": "2026-12-23 17:46"
-    },
-    {
-      "id": 51030873,
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "score": 497,
-      "by": "seizethecheese",
-      "comments": 248,
-      "time": "2026-12-23 23:53"
-    },
-    {
-      "id": 51034426,
-      "title": "Derek Lowe: A Clinical Trial Nightmare",
-      "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
-      "score": 39,
-      "by": "400thecat",
-      "comments": 8,
-      "time": "2026-12-24 07:18"
-    },
-    {
-      "id": 51016384,
-      "title": "ChromaType: Syntax Highlighting Baked into the Font",
-      "url": "https://paulirish.github.io/chromatype/",
-      "score": 66,
-      "by": "paulirish",
-      "comments": 7,
-      "time": "2026-12-23 00:25"
-    },
-    {
-      "id": 51034329,
-      "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
-      "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
-      "score": 1,
-      "by": "bluepnume",
-      "comments": 0,
-      "time": "2026-12-24 07:01"
-    },
-    {
-      "id": 51022204,
-      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "score": 26,
-      "by": "ColinWright",
-      "comments": 1,
-      "time": "2026-12-23 12:35"
-    },
-    {
-      "id": 51025260,
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "score": 370,
-      "by": "solaarphunk",
-      "comments": 143,
-      "time": "2026-12-23 16:29"
-    },
-    {
-      "id": 51029028,
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-      "score": 220,
-      "by": "pavel_lishin",
-      "comments": 118,
-      "time": "2026-12-23 21:18"
-    },
-    {
-      "id": 51009467,
-      "title": "Beyond the camera bump \u2013 An interview with MetaOptics",
-      "url": "https://www.metaoptics.sg/news/beyond-the-camera-bump-an-interview-with-metaoptics",
-      "score": 6,
-      "by": "ksec",
-      "comments": 0,
-      "time": "2026-12-22 16:51"
-    },
-    {
-      "id": 51032133,
-      "title": "A sonnet for another machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "score": 389,
-      "by": "frabjoused",
-      "comments": 386,
-      "time": "2026-12-24 02:13"
-    },
-    {
-      "id": 51028780,
-      "title": "Paged Out Issue #10 [pdf]",
-      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "score": 253,
-      "by": "todsacerdoti",
+      "id": 51046210,
+      "title": "Windows 3.1 source code from OS/2 leaked",
+      "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+      "score": 100,
+      "by": "khangaroo",
       "comments": 19,
-      "time": "2026-12-23 20:57"
+      "time": "2026-12-25 04:43"
     },
     {
-      "id": 51031812,
-      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-      "url": "#",
-      "score": 168,
-      "by": "nojs",
-      "comments": 79,
-      "time": "2026-12-24 01:38"
+      "id": 51023662,
+      "title": "I spent three months investigating Pangram's false positives",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "score": 163,
+      "by": "ravenical",
+      "comments": 90,
+      "time": "2026-12-23 14:39"
     },
     {
-      "id": 51028154,
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "score": 190,
-      "by": "hasheddan",
-      "comments": 45,
-      "time": "2026-12-23 20:02"
+      "id": 51041097,
+      "title": "An Ode to Header Files (2025)",
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "score": 127,
+      "by": "faresahmed",
+      "comments": 98,
+      "time": "2026-12-24 18:33"
     },
     {
-      "id": 51028871,
-      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
-      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-      "score": 133,
-      "by": "PaulHoule",
-      "comments": 47,
-      "time": "2026-12-23 21:04"
+      "id": 51036170,
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "score": 1222,
+      "by": "theanonymousone",
+      "comments": 729,
+      "time": "2026-12-24 11:33"
     },
     {
-      "id": 51018338,
-      "title": "Phantom of Heilbronn",
-      "url": "https://en.wikipedia.org/wiki/Phantom_of_Heilbronn",
-      "score": 21,
-      "by": "gradus_ad",
-      "comments": 5,
-      "time": "2026-12-23 04:22"
+      "id": 51021064,
+      "title": "Cutting files is a broken abstraction",
+      "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+      "score": 91,
+      "by": "ankitg12",
+      "comments": 38,
+      "time": "2026-12-23 10:29"
     },
     {
-      "id": 51007596,
-      "title": "Coloring Call Stacks",
-      "url": "https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html",
-      "score": 48,
-      "by": "kammerdiener",
-      "comments": 3,
-      "time": "2026-12-22 14:57"
+      "id": 51035998,
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "score": 278,
+      "by": "mektrik",
+      "comments": 96,
+      "time": "2026-12-24 11:07"
     },
     {
-      "id": 51028083,
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "score": 177,
-      "by": "rtam07",
-      "comments": 85,
-      "time": "2026-12-23 19:56"
-    },
-    {
-      "id": 51029680,
-      "title": "The Tragedy of WebRTC",
-      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-      "score": 139,
-      "by": "Sean-Der",
-      "comments": 50,
-      "time": "2026-12-23 22:12"
-    },
-    {
-      "id": 51028661,
-      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-      "url": "https://hexagonmath.org/2612.06298v1",
-      "score": 119,
-      "by": "csheehan10",
+      "id": 51044928,
+      "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+      "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+      "score": 91,
+      "by": "hn_acker",
       "comments": 23,
-      "time": "2026-12-23 20:45"
+      "time": "2026-12-25 01:04"
     },
     {
-      "id": 51033607,
-      "title": "Did OpenAI just ban Codex from composing music through code?",
-      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-      "score": 116,
-      "by": "yawnxyz",
-      "comments": 46,
-      "time": "2026-12-24 05:23"
-    },
-    {
-      "id": 51031398,
-      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-      "url": "https://nissestyrelsen.dk/en/index.html",
-      "score": 44,
-      "by": "bryanrasmussen",
-      "comments": 10,
-      "time": "2026-12-24 00:50"
+      "id": 51040683,
+      "title": "The App Store and the end of software scarcity",
+      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+      "score": 134,
+      "by": "ingve",
+      "comments": 125,
+      "time": "2026-12-24 17:56"
     }
   ]
 }
