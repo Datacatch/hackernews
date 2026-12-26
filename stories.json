@@ -1,276 +1,276 @@
 {
-  "fetched_at": "2026-12-25T11:23:50.079772",
+  "fetched_at": "2026-12-26T10:51:49.506246",
   "count": 30,
   "stories": [
+    {
+      "id": 51052051,
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "score": 1149,
+      "by": "theanonymousone",
+      "comments": 392,
+      "time": "2026-12-25 18:01"
+    },
+    {
+      "id": 51058181,
+      "title": "Happy Eyeballs v3 in Firefox",
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "score": 55,
+      "by": "doodlesdev",
+      "comments": 24,
+      "time": "2026-12-26 06:49"
+    },
+    {
+      "id": 51058031,
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "score": 59,
+      "by": "surprisetalk",
+      "comments": 46,
+      "time": "2026-12-26 06:21"
+    },
+    {
+      "id": 51053147,
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "#",
+      "score": 430,
+      "by": "floweronthehill",
+      "comments": 663,
+      "time": "2026-12-25 19:53"
+    },
+    {
+      "id": 51054158,
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "score": 456,
+      "by": "czottmann",
+      "comments": 406,
+      "time": "2026-12-25 21:29"
+    },
+    {
+      "id": 51055742,
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "score": 89,
+      "by": "rbanffy",
+      "comments": 54,
+      "time": "2026-12-26 00:39"
+    },
+    {
+      "id": 51050669,
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "score": 377,
+      "by": "ntnsndr",
+      "comments": 128,
+      "time": "2026-12-25 15:49"
+    },
+    {
+      "id": 51052363,
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "score": 184,
+      "by": "tosh",
+      "comments": 22,
+      "time": "2026-12-25 18:32"
+    },
+    {
+      "id": 51046184,
+      "title": "A proposal for a new KDE design system",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "score": 228,
+      "by": "luyu_wu",
+      "comments": 111,
+      "time": "2026-12-25 04:38"
+    },
+    {
+      "id": 51049398,
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "score": 669,
+      "by": "tosh",
+      "comments": 207,
+      "time": "2026-12-25 13:35"
+    },
+    {
+      "id": 51053511,
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "score": 186,
+      "by": "aiNohY6g",
+      "comments": 104,
+      "time": "2026-12-25 20:26"
+    },
+    {
+      "id": 51054657,
+      "title": "150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "score": 104,
+      "by": "sohkamyung",
+      "comments": 32,
+      "time": "2026-12-25 22:34"
+    },
+    {
+      "id": 51053272,
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "score": 155,
+      "by": "azhenley",
+      "comments": 91,
+      "time": "2026-12-25 20:05"
+    },
+    {
+      "id": 51056331,
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "score": 54,
+      "by": "drozd",
+      "comments": 7,
+      "time": "2026-12-26 01:53"
+    },
+    {
+      "id": 51051998,
+      "title": "World's largest telescope dome perform its first half-turn",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "score": 130,
+      "by": "Tomte",
+      "comments": 62,
+      "time": "2026-12-25 17:57"
+    },
+    {
+      "id": 51047663,
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "url": "https://github.com/1c3d1v3r/C-Portify",
+      "score": 221,
+      "by": "CTOSian",
+      "comments": 63,
+      "time": "2026-12-25 09:12"
+    },
+    {
+      "id": 51058093,
+      "title": "Bookworm is a 3D PDF reader",
+      "url": "https://github.com/resarytrew/bookworm",
+      "score": 27,
+      "by": "resarytrew",
+      "comments": 4,
+      "time": "2026-12-26 06:32"
+    },
+    {
+      "id": 51051835,
+      "title": "Leonard Bernstein \u2013 What is a Melody? [video]",
+      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+      "score": 128,
+      "by": "thunderbong",
+      "comments": 16,
+      "time": "2026-12-25 17:44"
+    },
+    {
+      "id": 51052301,
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "score": 199,
+      "by": "azhenley",
+      "comments": 96,
+      "time": "2026-12-25 18:26"
+    },
+    {
+      "id": 51049767,
+      "title": "Post-Millennium Problem 1",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+      "score": 151,
+      "by": "lokicik",
+      "comments": 58,
+      "time": "2026-12-25 14:11"
+    },
+    {
+      "id": 51050528,
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "#",
+      "score": 314,
+      "by": "dmitriisn",
+      "comments": 213,
+      "time": "2026-12-25 15:34"
+    },
     {
       "id": 51027595,
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "score": 1623,
+      "score": 1942,
       "by": "jorispeeters",
-      "comments": 569,
+      "comments": 700,
       "time": "2026-12-23 19:17"
     },
     {
-      "id": 51046440,
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "score": 730,
-      "by": "pr337h4m",
-      "comments": 242,
-      "time": "2026-12-25 05:34"
+      "id": 51048642,
+      "title": "The Teletext Museum",
+      "url": "https://teletext.mb21.co.uk/",
+      "score": 72,
+      "by": "reqo",
+      "comments": 19,
+      "time": "2026-12-25 12:03"
     },
     {
-      "id": 50991550,
-      "title": "Getting Started with Open Models",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "score": 1139,
-      "by": "abalashov",
-      "comments": 156,
-      "time": "2026-12-21 14:59"
-    },
-    {
-      "id": 51045612,
-      "title": "What's New in Ruby 4.1",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "score": 182,
-      "by": "nithinbekal",
-      "comments": 67,
-      "time": "2026-12-25 02:58"
-    },
-    {
-      "id": 51041924,
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "score": 573,
-      "by": "amlweems",
-      "comments": 194,
-      "time": "2026-12-24 19:48"
-    },
-    {
-      "id": 51043148,
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
-      "score": 337,
-      "by": "tech234a",
-      "comments": 98,
-      "time": "2026-12-24 21:42"
-    },
-    {
-      "id": 51046821,
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "url": "https://regolith-desktop.com/",
-      "score": 43,
-      "by": "kermatt",
-      "comments": 14,
-      "time": "2026-12-25 06:44"
-    },
-    {
-      "id": 51039205,
-      "title": "Tell HN: Merry Christmas",
-      "url": "#",
-      "score": 1383,
-      "by": "Bluestein",
-      "comments": 411,
-      "time": "2026-12-24 15:58"
-    },
-    {
-      "id": 51036098,
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "score": 872,
-      "by": "jacquesm",
-      "comments": 1091,
-      "time": "2026-12-24 11:23"
-    },
-    {
-      "id": 51046539,
-      "title": "Evenlab, a new color space",
-      "url": "https://meetevenlab.vercel.app/",
-      "score": 56,
-      "by": "hn-aarvin",
-      "comments": 17,
-      "time": "2026-12-25 05:54"
-    },
-    {
-      "id": 51045551,
-      "title": "Zerotier Data Security Incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "score": 123,
-      "by": "deepspace",
-      "comments": 54,
-      "time": "2026-12-25 02:49"
-    },
-    {
-      "id": 51039008,
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "score": 505,
-      "by": "trollied",
-      "comments": 232,
-      "time": "2026-12-24 15:42"
-    },
-    {
-      "id": 51045657,
-      "title": "Anacron was backdoored, what now",
-      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-      "score": 91,
-      "by": "todsacerdoti",
-      "comments": 62,
-      "time": "2026-12-25 03:05"
-    },
-    {
-      "id": 51046929,
-      "title": "CollectWise (YC F24) Is Hiring",
-      "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
-      "score": 1,
-      "by": "OBrien_1107",
+      "id": 51058253,
+      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+      "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+      "score": 31,
+      "by": "nalaginrut",
       "comments": 0,
-      "time": "2026-12-25 07:01"
+      "time": "2026-12-26 07:02"
+    },
+    {
+      "id": 51054983,
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "score": 202,
+      "by": "crab2",
+      "comments": 126,
+      "time": "2026-12-25 23:17"
     },
     {
       "id": 51025885,
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
-      "score": 1392,
+      "score": 1457,
       "by": "samwho",
-      "comments": 166,
+      "comments": 168,
       "time": "2026-12-23 17:13"
     },
     {
-      "id": 51030842,
-      "title": "The hard problem of consciousness doesn't correlate with anything",
-      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "score": 278,
-      "by": "paulpauper",
-      "comments": 472,
-      "time": "2026-12-23 23:50"
+      "id": 51053188,
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "score": 386,
+      "by": "enraged_camel",
+      "comments": 246,
+      "time": "2026-12-25 19:58"
     },
     {
-      "id": 51040075,
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "score": 264,
-      "by": "Jimmc414",
-      "comments": 126,
-      "time": "2026-12-24 17:05"
+      "id": 51048204,
+      "title": "A V.92 software modem that connects to real modems, plus the BBS",
+      "url": "https://github.com/D-Modem",
+      "score": 84,
+      "by": "rmoriz",
+      "comments": 16,
+      "time": "2026-12-25 10:52"
     },
     {
-      "id": 51028723,
-      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-      "score": 183,
-      "by": "toomuchtodo",
-      "comments": 92,
-      "time": "2026-12-23 20:50"
+      "id": 51050196,
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "score": 606,
+      "by": "aendruk",
+      "comments": 473,
+      "time": "2026-12-25 14:59"
     },
     {
-      "id": 51032936,
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "score": 187,
-      "by": "abixb",
-      "comments": 89,
-      "time": "2026-12-24 03:58"
-    },
-    {
-      "id": 51042528,
-      "title": "Roc is sans-io",
-      "url": "https://arjunbajaj.com/roc-is-sans-io/",
-      "score": 149,
-      "by": "arjunbajaj",
-      "comments": 32,
-      "time": "2026-12-24 20:40"
-    },
-    {
-      "id": 51028540,
-      "title": "Show HN: Say Sans \u2013 see how English sounds",
-      "url": "https://adam.am/saysans/",
-      "score": 236,
-      "by": "adammiribyan",
-      "comments": 125,
-      "time": "2026-12-23 20:34"
-    },
-    {
-      "id": 51035762,
-      "title": "I built a live commentator for my kids' table hockey game",
-      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-      "score": 170,
-      "by": "Brajeshwar",
-      "comments": 26,
-      "time": "2026-12-24 10:33"
-    },
-    {
-      "id": 51046210,
-      "title": "Windows 3.1 source code from OS/2 leaked",
-      "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-      "score": 100,
-      "by": "khangaroo",
-      "comments": 19,
-      "time": "2026-12-25 04:43"
-    },
-    {
-      "id": 51023662,
-      "title": "I spent three months investigating Pangram's false positives",
-      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-      "score": 163,
-      "by": "ravenical",
-      "comments": 90,
-      "time": "2026-12-23 14:39"
-    },
-    {
-      "id": 51041097,
-      "title": "An Ode to Header Files (2025)",
-      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "score": 127,
-      "by": "faresahmed",
-      "comments": 98,
-      "time": "2026-12-24 18:33"
-    },
-    {
-      "id": 51036170,
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "score": 1222,
-      "by": "theanonymousone",
-      "comments": 729,
-      "time": "2026-12-24 11:33"
-    },
-    {
-      "id": 51021064,
-      "title": "Cutting files is a broken abstraction",
-      "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
-      "score": 91,
-      "by": "ankitg12",
-      "comments": 38,
-      "time": "2026-12-23 10:29"
-    },
-    {
-      "id": 51035998,
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-      "url": "https://mackgrenfell.com/berlin-wall",
-      "score": 278,
-      "by": "mektrik",
-      "comments": 96,
-      "time": "2026-12-24 11:07"
-    },
-    {
-      "id": 51044928,
-      "title": "Meta's legal exposure for spammy ads isn't going away quickly",
-      "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
-      "score": 91,
-      "by": "hn_acker",
-      "comments": 23,
-      "time": "2026-12-25 01:04"
-    },
-    {
-      "id": 51040683,
-      "title": "The App Store and the end of software scarcity",
-      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
-      "score": 134,
-      "by": "ingve",
-      "comments": 125,
-      "time": "2026-12-24 17:56"
+      "id": 51049698,
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "score": 195,
+      "by": "vegetable",
+      "comments": 60,
+      "time": "2026-12-25 14:05"
     }
   ]
 }
