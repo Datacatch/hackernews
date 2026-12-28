@@ -1,276 +1,276 @@
 {
-  "fetched_at": "2026-12-27T11:00:00.751162",
+  "fetched_at": "2026-12-28T12:53:07.359132",
   "count": 30,
   "stories": [
     {
-      "id": 51071146,
-      "title": "Dav1d 1.6.0 Concorde",
-      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "score": 135,
-      "by": "ksec",
-      "comments": 22,
-      "time": "2026-12-27 06:48"
-    },
-    {
-      "id": 51062875,
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "score": 1053,
-      "by": "ksec",
-      "comments": 406,
-      "time": "2026-12-26 16:19"
-    },
-    {
-      "id": 51072336,
-      "title": "Asahi Linux Progress Linux 7.4",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "score": 15,
-      "by": "hjun1052",
-      "comments": 0,
-      "time": "2026-12-27 10:13"
-    },
-    {
-      "id": 51065904,
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "score": 336,
-      "by": "ndr",
-      "comments": 25,
-      "time": "2026-12-26 20:01"
-    },
-    {
-      "id": 51072023,
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "score": 87,
-      "by": "DeepLogin",
-      "comments": 40,
-      "time": "2026-12-27 09:16"
-    },
-    {
-      "id": 51070087,
-      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-      "score": 104,
-      "by": "gmays",
-      "comments": 127,
-      "time": "2026-12-27 03:47"
-    },
-    {
-      "id": 51035138,
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-      "score": 64,
-      "by": "luu",
-      "comments": 21,
-      "time": "2026-12-24 09:07"
-    },
-    {
-      "id": 51070142,
-      "title": "Dither is a programming language for creative coding",
-      "url": "https://dither-lang.netlify.app/",
-      "score": 99,
-      "by": "droidjj",
-      "comments": 19,
-      "time": "2026-12-27 03:57"
-    },
-    {
-      "id": 51071138,
-      "title": "Stryker \u2013 What is mutation testing?",
-      "url": "https://stryker-mutator.io/docs/",
-      "score": 51,
-      "by": "doodlesdev",
-      "comments": 24,
-      "time": "2026-12-27 06:47"
-    },
-    {
-      "id": 51070392,
-      "title": "WorldFlow \u2013 Large-scale Text-to-Video Generation in Representation Space",
-      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-      "score": 76,
-      "by": "JDDunn9",
-      "comments": 6,
-      "time": "2026-12-27 04:36"
-    },
-    {
-      "id": 51033495,
-      "title": "Revisiting Windows NT circa April 1991",
-      "url": "https://www.pcjs.org/blog/2026/12/21/",
-      "score": 66,
-      "by": "wewewedxfgdf",
-      "comments": 17,
-      "time": "2026-12-24 05:09"
-    },
-    {
-      "id": 51070459,
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "score": 53,
-      "by": "peter_d_sherman",
-      "comments": 23,
-      "time": "2026-12-27 04:46"
-    },
-    {
-      "id": 51023882,
-      "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
-      "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
-      "score": 19,
-      "by": "NordStreamYacht",
-      "comments": 0,
-      "time": "2026-12-23 14:53"
-    },
-    {
-      "id": 51027089,
-      "title": "Experimental Rust verifier for the SHRINCS signature scheme",
-      "url": "https://github.com/yuvadm/shrincs",
-      "score": 15,
-      "by": "znano",
-      "comments": 1,
-      "time": "2026-12-23 18:42"
-    },
-    {
-      "id": 51055663,
-      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "score": 327,
-      "by": "geox",
-      "comments": 76,
-      "time": "2026-12-26 00:31"
-    },
-    {
-      "id": 51066416,
-      "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
-      "url": "https://ukpirateradio.co.uk/",
-      "score": 192,
-      "by": "rdmuser",
-      "comments": 54,
-      "time": "2026-12-26 20:44"
-    },
-    {
-      "id": 51035710,
-      "title": "I spent 4 days trying to fake a human mouse",
-      "url": "https://sylvestre.dev/blog/human-mouse-movement",
-      "score": 12,
-      "by": "kugurerdem",
-      "comments": 2,
-      "time": "2026-12-24 10:27"
-    },
-    {
-      "id": 51061657,
-      "title": "The bitter lesson of biology: Compute doesn\u2019t always win",
-      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "score": 401,
-      "by": "JohnHammersley",
-      "comments": 407,
-      "time": "2026-12-26 14:51"
-    },
-    {
-      "id": 51066798,
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "score": 173,
-      "by": "dguard",
-      "comments": 42,
-      "time": "2026-12-26 21:18"
-    },
-    {
-      "id": 51071910,
-      "title": "Ask HN: Writing a Book",
+      "id": 51083345,
+      "title": "I'm Exhausted",
       "url": "#",
-      "score": 14,
-      "by": "roede",
-      "comments": 14,
-      "time": "2026-12-27 09:00"
+      "score": 992,
+      "by": "eayurt",
+      "comments": 400,
+      "time": "2026-12-28 07:38"
     },
     {
-      "id": 51057952,
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "score": 231,
-      "by": "geox",
-      "comments": 66,
-      "time": "2026-12-26 06:07"
+      "id": 51081074,
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "score": 514,
+      "by": "pavel_lishin",
+      "comments": 117,
+      "time": "2026-12-28 02:59"
     },
     {
-      "id": 51036435,
-      "title": "Kioxia develops firmware-based SSD recovery for radiation errors in orbit",
-      "url": "https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/",
-      "score": 36,
-      "by": "giuliomagnifico",
+      "id": 51080048,
+      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "score": 583,
+      "by": "cwaffles",
+      "comments": 297,
+      "time": "2026-12-28 00:56"
+    },
+    {
+      "id": 51084032,
+      "title": "Joining Thinking Machines",
+      "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "score": 77,
+      "by": "gwgundersen",
+      "comments": 21,
+      "time": "2026-12-28 08:42"
+    },
+    {
+      "id": 51085372,
+      "title": "I Give Up on Games",
+      "url": "https://ivysly.com/blog/i-give-up-on-games",
+      "score": 176,
+      "by": "Fraterkes",
+      "comments": 157,
+      "time": "2026-12-28 10:49"
+    },
+    {
+      "id": 51084462,
+      "title": "NetHack 5.0.1",
+      "url": "https://www.nethack.org/common/index.html",
+      "score": 55,
+      "by": "paraiuspau",
+      "comments": 9,
+      "time": "2026-12-28 09:21"
+    },
+    {
+      "id": 51081476,
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "url": "https://it.arizona.edu/incident",
+      "score": 130,
+      "by": "ircompute",
+      "comments": 10,
+      "time": "2026-12-28 03:45"
+    },
+    {
+      "id": 51054311,
+      "title": "Fsend \u2013 Computer-to-computer file transfer",
+      "url": "https://github.com/polius/fsend",
+      "score": 5,
+      "by": "rickcarlino",
+      "comments": 1,
+      "time": "2026-12-25 21:47"
+    },
+    {
+      "id": 51085572,
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "score": 56,
+      "by": "agos",
+      "comments": 9,
+      "time": "2026-12-28 11:09"
+    },
+    {
+      "id": 51080837,
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "score": 1744,
+      "by": "stefan_",
+      "comments": 490,
+      "time": "2026-12-28 02:32"
+    },
+    {
+      "id": 51085553,
+      "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "score": 44,
+      "by": "hannob",
+      "comments": 1,
+      "time": "2026-12-28 11:07"
+    },
+    {
+      "id": 51079983,
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "score": 176,
+      "by": "geerlingguy",
+      "comments": 69,
+      "time": "2026-12-28 00:46"
+    },
+    {
+      "id": 51080177,
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "url": "#",
+      "score": 155,
+      "by": "cookiengineer",
+      "comments": 396,
+      "time": "2026-12-28 01:14"
+    },
+    {
+      "id": 51041372,
+      "title": "Using Codex for echolocation on a Pixel 8",
+      "url": "https://corlin.io/echo-orbit",
+      "score": 15,
+      "by": "keithgroves",
+      "comments": 0,
+      "time": "2026-12-24 19:00"
+    },
+    {
+      "id": 51084326,
+      "title": "U.S. Has Launched Military Strike on Cuba",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "score": 458,
+      "by": "illidan1000",
+      "comments": 403,
+      "time": "2026-12-28 09:09"
+    },
+    {
+      "id": 51085152,
+      "title": "Exploring CPU Caches",
+      "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+      "score": 17,
+      "by": "dalvrosa",
+      "comments": 1,
+      "time": "2026-12-28 10:30"
+    },
+    {
+      "id": 51075712,
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "score": 600,
+      "by": "matthewmatthew",
+      "comments": 103,
+      "time": "2026-12-27 16:51"
+    },
+    {
+      "id": 51083908,
+      "title": "Playing Chess with Astra and Fable",
+      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+      "score": 97,
+      "by": "NigelTufnel",
+      "comments": 43,
+      "time": "2026-12-28 08:31"
+    },
+    {
+      "id": 51027024,
+      "title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
+      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "score": 48,
+      "by": "jethronethro",
       "comments": 5,
-      "time": "2026-12-24 12:03"
+      "time": "2026-12-23 18:38"
     },
     {
-      "id": 51069516,
-      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-      "score": 63,
-      "by": "fivebuckshop",
-      "comments": 15,
-      "time": "2026-12-27 02:28"
+      "id": 51079804,
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "score": 151,
+      "by": "andsoitis",
+      "comments": 96,
+      "time": "2026-12-28 00:19"
     },
     {
-      "id": 51070257,
-      "title": "OSAI Defense",
-      "url": "https://osaidefense.org/",
-      "score": 140,
-      "by": "simonpure",
-      "comments": 28,
-      "time": "2026-12-27 04:16"
+      "id": 51081936,
+      "title": "FM Radio Cartridge for Game Boy",
+      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "score": 116,
+      "by": "mindracer",
+      "comments": 10,
+      "time": "2026-12-28 04:39"
     },
     {
-      "id": 51062572,
-      "title": "How BART (Balanced Routing Tables) works",
-      "url": "https://gaissmai.github.io/bart/",
-      "score": 51,
-      "by": "todsacerdoti",
-      "comments": 27,
-      "time": "2026-12-26 16:00"
+      "id": 51072633,
+      "title": "New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "score": 628,
+      "by": "quantumauditlab",
+      "comments": 189,
+      "time": "2026-12-27 11:10"
     },
     {
-      "id": 51053815,
-      "title": "Roughly Here: Finds where you are from network delay alone",
-      "url": "https://roughlyhere.com/",
-      "score": 311,
-      "by": "theanonymousone",
+      "id": 51074546,
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "score": 1535,
+      "by": "joshstrange",
+      "comments": 636,
+      "time": "2026-12-27 15:02"
+    },
+    {
+      "id": 51080911,
+      "title": "My Little Software Factory",
+      "url": "https://obryant.dev/p/little-software-factory/",
+      "score": 107,
+      "by": "jacobobryant",
+      "comments": 47,
+      "time": "2026-12-28 02:42"
+    },
+    {
+      "id": 51073734,
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "score": 399,
+      "by": "_mpn_",
+      "comments": 81,
+      "time": "2026-12-27 13:45"
+    },
+    {
+      "id": 51079811,
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://echo.ls/smb1-ace/",
+      "score": 96,
+      "by": "maplet",
+      "comments": 29,
+      "time": "2026-12-28 00:21"
+    },
+    {
+      "id": 51080492,
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "score": 127,
+      "by": "kakedadaba",
+      "comments": 57,
+      "time": "2026-12-28 01:49"
+    },
+    {
+      "id": 51045308,
+      "title": "Everything I know about arithmetic tensor geometry",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "score": 187,
+      "by": "u1hcw9nx",
+      "comments": 48,
+      "time": "2026-12-25 02:05"
+    },
+    {
+      "id": 51074580,
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "score": 280,
+      "by": "sebastian_z",
       "comments": 131,
-      "time": "2026-12-25 20:55"
+      "time": "2026-12-27 15:05"
     },
     {
-      "id": 51066178,
-      "title": "C/C++: Faster Than Light Compiler",
-      "url": "https://rysana.com/ftlc",
-      "score": 170,
-      "by": "magoghm",
-      "comments": 153,
-      "time": "2026-12-26 20:23"
-    },
-    {
-      "id": 51067212,
-      "title": "State of Obsidian 2026",
-      "url": "https://obsidian.md/2026/",
-      "score": 153,
-      "by": "kepano",
-      "comments": 91,
-      "time": "2026-12-26 21:54"
-    },
-    {
-      "id": 51063954,
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "score": 199,
-      "by": "acossta",
-      "comments": 85,
-      "time": "2026-12-26 17:35"
-    },
-    {
-      "id": 51032454,
-      "title": "We Built the Saturn V",
-      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
-      "score": 178,
-      "by": "johnnyballgame",
-      "comments": 59,
-      "time": "2026-12-24 02:53"
+      "id": 51038736,
+      "title": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
+      "url": "https://fabian-kuebler.com/posts/ambitious-christmas-present/",
+      "score": 35,
+      "by": "FabianCarbonara",
+      "comments": 12,
+      "time": "2026-12-24 15:21"
     }
   ]
 }
