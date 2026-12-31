@@ -1,276 +1,276 @@
 {
-  "fetched_at": "2026-12-30T11:38:38.915335",
+  "fetched_at": "2026-12-31T11:59:41.357465",
   "count": 30,
   "stories": [
     {
-      "id": 51090202,
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "id": 51130170,
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "score": 403,
+      "by": "jacquesm",
+      "comments": 157,
+      "time": "2026-12-31 08:50"
+    },
+    {
+      "id": 51130763,
+      "title": "Tell HN: Happy New Year",
       "url": "#",
-      "score": 342,
-      "by": "amarlearning",
-      "comments": 233,
-      "time": "2026-12-28 16:44"
+      "score": 122,
+      "by": "pranshuchittora",
+      "comments": 44,
+      "time": "2026-12-31 10:11"
     },
     {
-      "id": 51117176,
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "score": 42,
-      "by": "hubraumhugo",
-      "comments": 15,
-      "time": "2026-12-30 10:37"
+      "id": 51130327,
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "score": 175,
+      "by": "vrganj",
+      "comments": 138,
+      "time": "2026-12-31 09:16"
     },
     {
-      "id": 51109070,
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "score": 1168,
-      "by": "MrFinch",
-      "comments": 499,
-      "time": "2026-12-29 20:01"
+      "id": 51129807,
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "score": 70,
+      "by": "_ZeD_",
+      "comments": 11,
+      "time": "2026-12-31 07:49"
     },
     {
-      "id": 51115843,
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "url": "https://arxiv.org/abs/2612.42643",
-      "score": 77,
-      "by": "matt_d",
-      "comments": 24,
-      "time": "2026-12-30 07:55"
+      "id": 51125724,
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "score": 620,
+      "by": "jacobedawson",
+      "comments": 372,
+      "time": "2026-12-30 22:47"
     },
     {
-      "id": 51115249,
-      "title": "Beating Neural Nets with Code",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
-      "score": 137,
-      "by": "piyh",
-      "comments": 55,
-      "time": "2026-12-30 06:35"
+      "id": 51120999,
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "score": 1181,
+      "by": "frabjoused",
+      "comments": 545,
+      "time": "2026-12-30 16:50"
     },
     {
-      "id": 51109767,
-      "title": "Ask HN: Best short but information dense books?",
-      "url": "#",
-      "score": 609,
-      "by": "ex-aws-dude",
-      "comments": 411,
-      "time": "2026-12-29 20:50"
+      "id": 51129845,
+      "title": "Show HN: Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "url": "https://github.com/sunmodza/picgrep",
+      "score": 54,
+      "by": "sunmodza",
+      "comments": 9,
+      "time": "2026-12-31 07:55"
     },
     {
-      "id": 51114459,
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "score": 601,
-      "by": "fireflysentinel",
-      "comments": 247,
-      "time": "2026-12-30 04:39"
+      "id": 51129195,
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "score": 276,
+      "by": "rzk",
+      "comments": 101,
+      "time": "2026-12-31 06:05"
     },
     {
-      "id": 51073518,
-      "title": "Ttf.wtf \u2013 Lying with Ligatures",
-      "url": "https://ttf.wtf/",
-      "score": 24,
-      "by": "beepp",
-      "comments": 10,
-      "time": "2026-12-27 13:18"
+      "id": 51109579,
+      "title": "Dark Magic with Matrix",
+      "url": "https://www.nijho.lt/post/dark-magic-with-matrix/",
+      "score": 13,
+      "by": "Munksgaard",
+      "comments": 2,
+      "time": "2026-12-29 20:35"
     },
     {
-      "id": 51106419,
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
-      "score": 767,
-      "by": "plurby",
-      "comments": 344,
-      "time": "2026-12-29 16:56"
+      "id": 51127216,
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "score": 245,
+      "by": "handfuloflight",
+      "comments": 73,
+      "time": "2026-12-31 01:19"
     },
     {
-      "id": 51111927,
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "score": 294,
-      "by": "notfried",
-      "comments": 24,
-      "time": "2026-12-29 23:33"
+      "id": 51131263,
+      "title": "I just stole $960 from the lemmy.1095. me spambots",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "score": 23,
+      "by": "jeena",
+      "comments": 1,
+      "time": "2026-12-31 11:11"
     },
     {
-      "id": 51106581,
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "score": 325,
-      "by": "giuliomagnifico",
-      "comments": 47,
-      "time": "2026-12-29 17:06"
+      "id": 51130541,
+      "title": "ARTEX attacks and how to stop them",
+      "url": "https://stopartex.com/ttps",
+      "score": 29,
+      "by": "charlieekelly",
+      "comments": 27,
+      "time": "2026-12-31 09:42"
     },
     {
-      "id": 51105149,
-      "title": "The next wave of software innovation will come from removing layers",
-      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-      "score": 299,
-      "by": "theanonymousone",
-      "comments": 177,
-      "time": "2026-12-29 15:33"
+      "id": 51120843,
+      "title": "Shrooms.md \u2013 recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "score": 604,
+      "by": "idempotent_",
+      "comments": 176,
+      "time": "2026-12-30 16:34"
     },
     {
-      "id": 51094394,
-      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
-      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
-      "score": 189,
-      "by": "882542F3884314B",
-      "comments": 173,
-      "time": "2026-12-28 21:12"
+      "id": 51116563,
+      "title": "Why I love Julia",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "score": 199,
+      "by": "ndr",
+      "comments": 94,
+      "time": "2026-12-30 09:22"
+    },
+    {
+      "id": 51121362,
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "score": 451,
+      "by": "speckx",
+      "comments": 263,
+      "time": "2026-12-30 17:21"
+    },
+    {
+      "id": 51129875,
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "score": 112,
+      "by": "Brajeshwar",
+      "comments": 34,
+      "time": "2026-12-31 08:00"
+    },
+    {
+      "id": 51101657,
+      "title": "Cosmic Triangles Open a Window to the Origin of Time (2019)",
+      "url": "https://www.quantamagazine.org/the-origin-of-time-bootstrapped-from-fundamental-symmetries-20191029/",
+      "score": 15,
+      "by": "andsoitis",
+      "comments": 4,
+      "time": "2026-12-29 10:29"
+    },
+    {
+      "id": 51103003,
+      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+      "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
+      "score": 111,
+      "by": "surprisetalk",
+      "comments": 44,
+      "time": "2026-12-29 13:00"
+    },
+    {
+      "id": 51125212,
+      "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "score": 180,
+      "by": "nickdrozd",
+      "comments": 54,
+      "time": "2026-12-30 22:09"
+    },
+    {
+      "id": 51120890,
+      "title": "Vegetables are now half as nutritious than 60 years ago?",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "score": 401,
+      "by": "Tomte",
+      "comments": 196,
+      "time": "2026-12-30 16:38"
+    },
+    {
+      "id": 51120884,
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "score": 1049,
+      "by": "jonathanhuang",
+      "comments": 226,
+      "time": "2026-12-30 16:38"
     },
     {
       "id": 51076195,
       "title": "ARMing Java: digging into an obscure hardware JVM",
       "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-      "score": 21,
+      "score": 202,
       "by": "mands",
-      "comments": 2,
+      "comments": 66,
       "time": "2026-12-27 17:39"
     },
     {
-      "id": 51104011,
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "score": 1681,
-      "by": "acossta",
-      "comments": 849,
-      "time": "2026-12-29 14:16"
+      "id": 51095175,
+      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+      "score": 124,
+      "by": "dverlaeckt80",
+      "comments": 19,
+      "time": "2026-12-28 22:04"
     },
     {
-      "id": 51114644,
-      "title": "Beating Super Mario Bros. In Under 1 Minute",
-      "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
-      "score": 53,
-      "by": "33a",
-      "comments": 22,
-      "time": "2026-12-30 05:06"
+      "id": 51131345,
+      "title": "Decline of Beavers Might Be Responsible for the Link Between Uralic Languages",
+      "url": "https://www.iflscience.com/the-decline-of-beavers-might-be-responsible-for-the-curious-link-between-finnish-estonian-and-hungarian-85554",
+      "score": 6,
+      "by": "0xdada",
+      "comments": 0,
+      "time": "2026-12-31 11:20"
     },
     {
-      "id": 51098506,
-      "title": "A \u00a36 radar motion sensor that detects people through a closed door",
-      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-      "score": 164,
-      "by": "titusblair",
-      "comments": 35,
-      "time": "2026-12-29 03:36"
+      "id": 51112272,
+      "title": "Oooops they did it again [video]",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "score": 123,
+      "by": "ndmrs",
+      "comments": 50,
+      "time": "2026-12-30 00:04"
     },
     {
-      "id": 51105330,
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "score": 543,
-      "by": "CostasSarantino",
-      "comments": 135,
-      "time": "2026-12-29 15:45"
+      "id": 51123718,
+      "title": "RSS is the modern web at a more sensible pace",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "score": 432,
+      "by": "speckx",
+      "comments": 176,
+      "time": "2026-12-30 20:12"
     },
     {
-      "id": 51109304,
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "score": 253,
-      "by": "agusnicco",
-      "comments": 41,
-      "time": "2026-12-29 20:17"
+      "id": 51090202,
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "#",
+      "score": 1145,
+      "by": "amarlearning",
+      "comments": 762,
+      "time": "2026-12-28 16:44"
     },
     {
-      "id": 51104864,
-      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-      "url": "https://john-leitch.github.io/win31.html",
-      "score": 200,
-      "by": "JohnLeitch",
-      "comments": 94,
-      "time": "2026-12-29 15:16"
+      "id": 51091612,
+      "title": "The stubborn genius of Theodore Major",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+      "score": 91,
+      "by": "worik",
+      "comments": 17,
+      "time": "2026-12-28 18:11"
     },
     {
-      "id": 51108394,
-      "title": "We have forgotten that privacy is a means, not a goal [video]",
-      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-      "score": 229,
-      "by": "layer8",
-      "comments": 123,
-      "time": "2026-12-29 19:14"
+      "id": 51129750,
+      "title": "Local privilege escalation in touchpad driver old Asus laptops",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-137719",
+      "score": 13,
+      "by": "yread",
+      "comments": 3,
+      "time": "2026-12-31 07:40"
     },
     {
-      "id": 51110347,
-      "title": "String operations are evil",
-      "url": "https://boppreh.com/strings",
-      "score": 196,
-      "by": "BoppreH",
-      "comments": 96,
-      "time": "2026-12-29 21:29"
-    },
-    {
-      "id": 51092945,
-      "title": "Si4825-A10 Broadcast Mechanical Tuning Am/FM/SW Radio Receiver [pdf]",
-      "url": "https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si4825-A10.pdf",
-      "score": 19,
-      "by": "rustoo",
-      "comments": 7,
-      "time": "2026-12-28 19:37"
-    },
-    {
-      "id": 51108351,
-      "title": "Troomi: \u201cMilitary-grade security\u201d for kids, zero-grade security in practice",
-      "url": "https://pentester.ca/blog/troomi",
-      "score": 217,
-      "by": "usdogu",
-      "comments": 72,
-      "time": "2026-12-29 19:11"
-    },
-    {
-      "id": 51091116,
-      "title": "The Usefulness of Useless Knowledge",
-      "url": "https://www.ias.edu/ideas/usefulness-useless-knowledge",
-      "score": 49,
-      "by": "ferryth",
-      "comments": 7,
-      "time": "2026-12-28 17:44"
-    },
-    {
-      "id": 51110905,
-      "title": "Why is everyone making the same game?",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "score": 596,
-      "by": "chungusman",
-      "comments": 403,
-      "time": "2026-12-29 22:09"
-    },
-    {
-      "id": 51115743,
-      "title": "Surging electricity investment is transforming life in the global south",
-      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
-      "score": 78,
-      "by": "andsoitis",
-      "comments": 100,
-      "time": "2026-12-30 07:44"
-    },
-    {
-      "id": 51106023,
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "score": 273,
-      "by": "freelaptops",
-      "comments": 35,
-      "time": "2026-12-29 16:30"
-    },
-    {
-      "id": 51102137,
-      "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
-      "url": "https://github.com/colombo-77/trapman",
-      "score": 131,
-      "by": "champike",
-      "comments": 27,
-      "time": "2026-12-29 11:30"
-    },
-    {
-      "id": 51099688,
-      "title": "An image diffusion model inside a font",
-      "url": "https://glyphs.maxbridgland.com/",
-      "score": 45,
-      "by": "mortenjorck",
-      "comments": 5,
-      "time": "2026-12-29 06:07"
+      "id": 51122603,
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "score": 143,
+      "by": "coloneltcb",
+      "comments": 52,
+      "time": "2026-12-30 18:58"
     }
   ]
 }
