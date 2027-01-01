@@ -1,276 +1,276 @@
 {
-  "fetched_at": "2026-12-31T11:59:41.357465",
+  "fetched_at": "2027-01-01T12:20:25.676081",
   "count": 30,
   "stories": [
     {
-      "id": 51130170,
+      "id": 51143884,
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "score": 487,
+      "by": "aiunpacks",
+      "comments": 126,
+      "time": "2027-01-01 07:21"
+    },
+    {
+      "id": 51137492,
+      "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "score": 651,
+      "by": "rzk",
+      "comments": 130,
+      "time": "2026-12-31 19:19"
+    },
+    {
+      "id": 51143406,
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "score": 236,
+      "by": "Jimmc414",
+      "comments": 72,
+      "time": "2027-01-01 05:54"
+    },
+    {
+      "id": 51144190,
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "score": 96,
+      "by": "felineflock",
+      "comments": 29,
+      "time": "2027-01-01 08:13"
+    },
+    {
+      "id": 51136885,
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "score": 897,
+      "by": "jasondavies",
+      "comments": 224,
+      "time": "2026-12-31 18:35"
+    },
+    {
+      "id": 51139671,
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "#",
+      "score": 688,
+      "by": "matt3210",
+      "comments": 505,
+      "time": "2026-12-31 22:33"
+    },
+    {
+      "id": 51145206,
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "url": "https://github.com/ianchitdas/Cadence",
+      "score": 14,
+      "by": "anchit555",
+      "comments": 1,
+      "time": "2027-01-01 10:46"
+    },
+    {
+      "id": 51114427,
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "score": 92,
+      "by": "1659447091",
+      "comments": 27,
+      "time": "2026-12-30 04:35"
+    },
+    {
+      "id": 51139122,
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "score": 125,
+      "by": "momentmaker",
+      "comments": 20,
+      "time": "2026-12-31 21:37"
+    },
+    {
+      "id": 51136895,
+      "title": "Bliss lies on the other side of boredom",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "score": 160,
+      "by": "saikatsg",
+      "comments": 24,
+      "time": "2026-12-31 18:36"
+    },
+    {
+      "id": 51137210,
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "score": 170,
+      "by": "holler",
+      "comments": 191,
+      "time": "2026-12-31 19:00"
+    },
+    {
+      "id": 51128948,
+      "title": "Espix: A small Unix-like operating system for the ESP32",
+      "url": "https://github.com/RoanBrand/espix",
+      "score": 93,
+      "by": "sohkamyung",
+      "comments": 18,
+      "time": "2026-12-31 05:17"
+    },
+    {
+      "id": 51108697,
+      "title": "\"Read Kierkegaard. And Flush.\"",
+      "url": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
+      "score": 45,
+      "by": "NaOH",
+      "comments": 10,
+      "time": "2026-12-29 19:37"
+    },
+    {
+      "id": 51139625,
+      "title": "Open Problems in History",
+      "url": "https://historyproblems.com/about",
+      "score": 181,
+      "by": "whythismatters",
+      "comments": 51,
+      "time": "2026-12-31 22:28"
+    },
+    {
+      "id": 51141224,
+      "title": "Keeping SSH keys off my laptop",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "score": 144,
+      "by": "taubek",
+      "comments": 52,
+      "time": "2027-01-01 01:13"
+    },
+    {
+      "id": 51138528,
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "score": 1046,
+      "by": "jdoliner",
+      "comments": 726,
+      "time": "2026-12-31 20:43"
+    },
+    {
+      "id": 51142878,
+      "title": "The Joy of Kintsugi",
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "score": 84,
+      "by": "Curiositry",
+      "comments": 22,
+      "time": "2027-01-01 04:28"
+    },
+    {
+      "id": 51096951,
+      "title": "Show HN: Uncraq \u2013 Put Humpty Dumpty back together with AI in the browser",
+      "url": "https://omalled.com/projects/apps/uncraq/",
+      "score": 25,
+      "by": "omalled",
+      "comments": 2,
+      "time": "2026-12-29 00:28"
+    },
+    {
+      "id": 51100753,
+      "title": "Beating Posits at Their Own Game: Takum Arithmetic",
+      "url": "https://arxiv.org/abs/2404.18603",
+      "score": 8,
+      "by": "g0xA52A2A",
+      "comments": 0,
+      "time": "2026-12-29 08:24"
+    },
+    {
+      "id": 51137603,
+      "title": "Humans will walk on the Moon again before HS2 is finished",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "score": 117,
+      "by": "speckx",
+      "comments": 159,
+      "time": "2026-12-31 19:26"
+    },
+    {
+      "id": 51124141,
+      "title": "TinyGo on a Macintosh Plus",
+      "url": "https://dave.cheney.net/tinygo-m68k/",
+      "score": 48,
+      "by": "davecheney",
+      "comments": 7,
+      "time": "2026-12-30 20:44"
+    },
+    {
+      "id": 51139409,
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": "#",
+      "score": 400,
+      "by": "Michelangelo11",
+      "comments": 254,
+      "time": "2026-12-31 22:05"
+    },
+    {
+      "id": 51133521,
+      "title": "Home Assistant, beyond the light switch",
+      "url": "https://dr-knz.net/ha/",
+      "score": 180,
+      "by": "knz42",
+      "comments": 97,
+      "time": "2026-12-31 14:51"
+    },
+    {
+      "id": 51130173,
+      "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
+      "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
+      "score": 60,
+      "by": "thunderbong",
+      "comments": 4,
+      "time": "2026-12-31 08:51"
+    },
+    {
+      "id": 51081370,
+      "title": "1950s television \u2013 6 channels, live streaming",
+      "url": "https://1950stelevision.com/",
+      "score": 51,
+      "by": "ggm",
+      "comments": 16,
+      "time": "2026-12-28 03:33"
+    },
+    {
+      "id": 51129161,
+      "title": "A new generation of futexes",
+      "url": "https://lwn.net/Articles/1102988/",
+      "score": 64,
+      "by": "Georgelemental",
+      "comments": 7,
+      "time": "2026-12-31 05:56"
+    },
+    {
+      "id": 51104900,
+      "title": "Nice Plaintext Formats",
+      "url": "https://aartaka.me/plaintext-formats.html",
+      "score": 144,
+      "by": "zdw",
+      "comments": 75,
+      "time": "2026-12-29 15:18"
+    },
+    {
+      "id": 51134890,
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 403,
-      "by": "jacquesm",
-      "comments": 157,
-      "time": "2026-12-31 08:50"
+      "score": 915,
+      "by": "saaaaaam",
+      "comments": 613,
+      "time": "2026-12-31 16:22"
     },
     {
-      "id": 51130763,
-      "title": "Tell HN: Happy New Year",
-      "url": "#",
-      "score": 122,
-      "by": "pranshuchittora",
-      "comments": 44,
-      "time": "2026-12-31 10:11"
-    },
-    {
-      "id": 51130327,
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "score": 175,
-      "by": "vrganj",
-      "comments": 138,
-      "time": "2026-12-31 09:16"
-    },
-    {
-      "id": 51129807,
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "score": 70,
-      "by": "_ZeD_",
-      "comments": 11,
-      "time": "2026-12-31 07:49"
-    },
-    {
-      "id": 51125724,
-      "title": "Cryptographic Algorithm Transitions",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "score": 620,
-      "by": "jacobedawson",
-      "comments": 372,
-      "time": "2026-12-30 22:47"
-    },
-    {
-      "id": 51120999,
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "score": 1181,
-      "by": "frabjoused",
-      "comments": 545,
-      "time": "2026-12-30 16:50"
-    },
-    {
-      "id": 51129845,
-      "title": "Show HN: Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-      "url": "https://github.com/sunmodza/picgrep",
-      "score": 54,
-      "by": "sunmodza",
-      "comments": 9,
-      "time": "2026-12-31 07:55"
-    },
-    {
-      "id": 51129195,
-      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
-      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-      "score": 276,
-      "by": "rzk",
-      "comments": 101,
-      "time": "2026-12-31 06:05"
-    },
-    {
-      "id": 51109579,
-      "title": "Dark Magic with Matrix",
-      "url": "https://www.nijho.lt/post/dark-magic-with-matrix/",
-      "score": 13,
-      "by": "Munksgaard",
-      "comments": 2,
-      "time": "2026-12-29 20:35"
-    },
-    {
-      "id": 51127216,
-      "title": "Computer, Please",
-      "url": "https://computerplease.dev/",
-      "score": 245,
-      "by": "handfuloflight",
-      "comments": 73,
-      "time": "2026-12-31 01:19"
-    },
-    {
-      "id": 51131263,
-      "title": "I just stole $960 from the lemmy.1095. me spambots",
-      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-      "score": 23,
-      "by": "jeena",
-      "comments": 1,
-      "time": "2026-12-31 11:11"
-    },
-    {
-      "id": 51130541,
-      "title": "ARTEX attacks and how to stop them",
-      "url": "https://stopartex.com/ttps",
-      "score": 29,
-      "by": "charlieekelly",
-      "comments": 27,
-      "time": "2026-12-31 09:42"
-    },
-    {
-      "id": 51120843,
-      "title": "Shrooms.md \u2013 recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "score": 604,
-      "by": "idempotent_",
-      "comments": 176,
-      "time": "2026-12-30 16:34"
-    },
-    {
-      "id": 51116563,
-      "title": "Why I love Julia",
-      "url": "https://blog.ofdisorder.de/blogs/006.html",
-      "score": 199,
-      "by": "ndr",
-      "comments": 94,
-      "time": "2026-12-30 09:22"
-    },
-    {
-      "id": 51121362,
-      "title": "Down the USB-C rabbit hole",
-      "url": "https://chuck.is/usb-c/",
-      "score": 451,
-      "by": "speckx",
-      "comments": 263,
-      "time": "2026-12-30 17:21"
-    },
-    {
-      "id": 51129875,
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "score": 112,
-      "by": "Brajeshwar",
+      "id": 51140829,
+      "title": "The $25B Eigenvector (2006) [pdf]",
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "score": 99,
+      "by": "jxmorris12",
       "comments": 34,
-      "time": "2026-12-31 08:00"
+      "time": "2027-01-01 00:33"
     },
     {
-      "id": 51101657,
-      "title": "Cosmic Triangles Open a Window to the Origin of Time (2019)",
-      "url": "https://www.quantamagazine.org/the-origin-of-time-bootstrapped-from-fundamental-symmetries-20191029/",
-      "score": 15,
-      "by": "andsoitis",
-      "comments": 4,
-      "time": "2026-12-29 10:29"
-    },
-    {
-      "id": 51103003,
-      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
-      "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
-      "score": 111,
-      "by": "surprisetalk",
-      "comments": 44,
-      "time": "2026-12-29 13:00"
-    },
-    {
-      "id": 51125212,
-      "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
-      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "score": 180,
-      "by": "nickdrozd",
-      "comments": 54,
-      "time": "2026-12-30 22:09"
-    },
-    {
-      "id": 51120890,
-      "title": "Vegetables are now half as nutritious than 60 years ago?",
-      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-      "score": 401,
-      "by": "Tomte",
-      "comments": 196,
-      "time": "2026-12-30 16:38"
-    },
-    {
-      "id": 51120884,
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "score": 1049,
-      "by": "jonathanhuang",
-      "comments": 226,
-      "time": "2026-12-30 16:38"
-    },
-    {
-      "id": 51076195,
-      "title": "ARMing Java: digging into an obscure hardware JVM",
-      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-      "score": 202,
-      "by": "mands",
-      "comments": 66,
-      "time": "2026-12-27 17:39"
-    },
-    {
-      "id": 51095175,
-      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
-      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
-      "score": 124,
-      "by": "dverlaeckt80",
-      "comments": 19,
-      "time": "2026-12-28 22:04"
-    },
-    {
-      "id": 51131345,
-      "title": "Decline of Beavers Might Be Responsible for the Link Between Uralic Languages",
-      "url": "https://www.iflscience.com/the-decline-of-beavers-might-be-responsible-for-the-curious-link-between-finnish-estonian-and-hungarian-85554",
-      "score": 6,
-      "by": "0xdada",
-      "comments": 0,
-      "time": "2026-12-31 11:20"
-    },
-    {
-      "id": 51112272,
-      "title": "Oooops they did it again [video]",
-      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
-      "score": 123,
-      "by": "ndmrs",
-      "comments": 50,
-      "time": "2026-12-30 00:04"
-    },
-    {
-      "id": 51123718,
-      "title": "RSS is the modern web at a more sensible pace",
-      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "score": 432,
-      "by": "speckx",
-      "comments": 176,
-      "time": "2026-12-30 20:12"
-    },
-    {
-      "id": 51090202,
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "url": "#",
-      "score": 1145,
-      "by": "amarlearning",
-      "comments": 762,
-      "time": "2026-12-28 16:44"
-    },
-    {
-      "id": 51091612,
-      "title": "The stubborn genius of Theodore Major",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
-      "score": 91,
-      "by": "worik",
-      "comments": 17,
-      "time": "2026-12-28 18:11"
-    },
-    {
-      "id": 51129750,
-      "title": "Local privilege escalation in touchpad driver old Asus laptops",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-137719",
-      "score": 13,
-      "by": "yread",
-      "comments": 3,
-      "time": "2026-12-31 07:40"
-    },
-    {
-      "id": 51122603,
-      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
-      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
-      "score": 143,
-      "by": "coloneltcb",
-      "comments": 52,
-      "time": "2026-12-30 18:58"
+      "id": 51103908,
+      "title": "First year of Paseo, and what's next",
+      "url": "https://paseo.sh/blog/first-year-of-paseo",
+      "score": 40,
+      "by": "boudra",
+      "comments": 31,
+      "time": "2026-12-29 14:07"
     }
   ]
 }
