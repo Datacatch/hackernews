@@ -1,276 +1,276 @@
 {
-  "fetched_at": "2027-01-01T12:20:25.676081",
+  "fetched_at": "2027-01-02T11:12:16.573558",
   "count": 30,
   "stories": [
     {
-      "id": 51143884,
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "score": 487,
-      "by": "aiunpacks",
-      "comments": 126,
-      "time": "2027-01-01 07:21"
+      "id": 51155532,
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "score": 558,
+      "by": "loganfrederick",
+      "comments": 100,
+      "time": "2027-01-02 02:42"
     },
     {
-      "id": 51137492,
-      "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
-      "url": "https://thelastshelf.org/",
-      "score": 651,
-      "by": "rzk",
-      "comments": 130,
-      "time": "2026-12-31 19:19"
+      "id": 51156787,
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "score": 278,
+      "by": "ai_critic",
+      "comments": 119,
+      "time": "2027-01-02 05:49"
     },
     {
-      "id": 51143406,
-      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-      "score": 236,
-      "by": "Jimmc414",
-      "comments": 72,
-      "time": "2027-01-01 05:54"
-    },
-    {
-      "id": 51144190,
-      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-      "score": 96,
-      "by": "felineflock",
+      "id": 51157653,
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "url": "https://font.subf.dev/?v=8",
+      "score": 80,
+      "by": "gpessia",
       "comments": 29,
-      "time": "2027-01-01 08:13"
+      "time": "2027-01-02 08:15"
+    },
+    {
+      "id": 51147014,
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "#",
+      "score": 575,
+      "by": "newswangerd",
+      "comments": 504,
+      "time": "2027-01-01 14:12"
+    },
+    {
+      "id": 51156201,
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "url": "https://ghost.hack.build",
+      "score": 192,
+      "by": "virgilvox",
+      "comments": 63,
+      "time": "2027-01-02 04:13"
+    },
+    {
+      "id": 51122560,
+      "title": "3D printing: How we print our own server parts",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "score": 147,
+      "by": "_____k",
+      "comments": 71,
+      "time": "2026-12-30 18:55"
+    },
+    {
+      "id": 51154827,
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "score": 279,
+      "by": "simonw",
+      "comments": 138,
+      "time": "2027-01-02 01:14"
+    },
+    {
+      "id": 51130398,
+      "title": "How many hours does it take to make a friend?",
+      "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+      "score": 66,
+      "by": "AFF87",
+      "comments": 31,
+      "time": "2026-12-31 09:24"
+    },
+    {
+      "id": 51148915,
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "score": 808,
+      "by": "lasajar",
+      "comments": 253,
+      "time": "2027-01-01 17:06"
+    },
+    {
+      "id": 51126426,
+      "title": "My 250-kilowatt home radar system",
+      "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+      "score": 68,
+      "by": "beala",
+      "comments": 5,
+      "time": "2026-12-30 23:56"
+    },
+    {
+      "id": 51158402,
+      "title": "Universities are dead. You just haven't noticed yet",
+      "url": "https://dusted.codes/universities-are-already-dead",
+      "score": 6,
+      "by": "dustedcodes",
+      "comments": 7,
+      "time": "2027-01-02 10:09"
+    },
+    {
+      "id": 51146566,
+      "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "score": 246,
+      "by": "mattgodbolt",
+      "comments": 104,
+      "time": "2027-01-01 13:29"
+    },
+    {
+      "id": 51092557,
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "score": 274,
+      "by": "wondersky",
+      "comments": 75,
+      "time": "2026-12-28 19:09"
+    },
+    {
+      "id": 51147917,
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "score": 620,
+      "by": "lokicik",
+      "comments": 539,
+      "time": "2027-01-01 15:43"
+    },
+    {
+      "id": 51130128,
+      "title": "Turn your Mermaid architecture into claymotion",
+      "url": "https://suvirbhargav.github.io/claymaid/",
+      "score": 145,
+      "by": "suvirb",
+      "comments": 14,
+      "time": "2026-12-31 08:43"
+    },
+    {
+      "id": 51151577,
+      "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "score": 230,
+      "by": "ChrisArchitect",
+      "comments": 74,
+      "time": "2027-01-01 20:14"
+    },
+    {
+      "id": 51152038,
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "score": 240,
+      "by": "freelaptops",
+      "comments": 46,
+      "time": "2027-01-01 20:54"
+    },
+    {
+      "id": 51152617,
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "score": 166,
+      "by": "cwal37",
+      "comments": 30,
+      "time": "2027-01-01 21:44"
     },
     {
       "id": 51136885,
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
-      "score": 897,
+      "score": 1117,
       "by": "jasondavies",
-      "comments": 224,
+      "comments": 269,
       "time": "2026-12-31 18:35"
     },
     {
-      "id": 51139671,
-      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "id": 51144935,
+      "title": "Ask HN: What hidden gems did you ship in 2026?",
       "url": "#",
-      "score": 688,
-      "by": "matt3210",
-      "comments": 505,
-      "time": "2026-12-31 22:33"
+      "score": 194,
+      "by": "philbo",
+      "comments": 419,
+      "time": "2027-01-01 10:08"
     },
     {
-      "id": 51145206,
-      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
-      "url": "https://github.com/ianchitdas/Cadence",
-      "score": 14,
-      "by": "anchit555",
-      "comments": 1,
-      "time": "2027-01-01 10:46"
+      "id": 51156396,
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "score": 51,
+      "by": "Jimmc414",
+      "comments": 25,
+      "time": "2027-01-02 04:43"
     },
     {
-      "id": 51114427,
-      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-      "score": 92,
-      "by": "1659447091",
-      "comments": 27,
-      "time": "2026-12-30 04:35"
+      "id": 51147905,
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "score": 400,
+      "by": "tjansen",
+      "comments": 239,
+      "time": "2027-01-01 15:42"
     },
     {
-      "id": 51139122,
-      "title": "Squid reveal a different evolutionary route to complex nervous systems",
-      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-      "score": 125,
-      "by": "momentmaker",
-      "comments": 20,
-      "time": "2026-12-31 21:37"
-    },
-    {
-      "id": 51136895,
-      "title": "Bliss lies on the other side of boredom",
-      "url": "https://www.henrikkarlsson.xyz/p/boredom",
-      "score": 160,
-      "by": "saikatsg",
-      "comments": 24,
-      "time": "2026-12-31 18:36"
-    },
-    {
-      "id": 51137210,
-      "title": "Optimus Gen 3 plays soccer [video]",
-      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-      "score": 170,
-      "by": "holler",
-      "comments": 191,
-      "time": "2026-12-31 19:00"
-    },
-    {
-      "id": 51128948,
-      "title": "Espix: A small Unix-like operating system for the ESP32",
-      "url": "https://github.com/RoanBrand/espix",
-      "score": 93,
-      "by": "sohkamyung",
-      "comments": 18,
-      "time": "2026-12-31 05:17"
-    },
-    {
-      "id": 51108697,
-      "title": "\"Read Kierkegaard. And Flush.\"",
-      "url": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
-      "score": 45,
-      "by": "NaOH",
-      "comments": 10,
-      "time": "2026-12-29 19:37"
-    },
-    {
-      "id": 51139625,
-      "title": "Open Problems in History",
-      "url": "https://historyproblems.com/about",
-      "score": 181,
-      "by": "whythismatters",
-      "comments": 51,
-      "time": "2026-12-31 22:28"
-    },
-    {
-      "id": 51141224,
-      "title": "Keeping SSH keys off my laptop",
-      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-      "score": 144,
-      "by": "taubek",
-      "comments": 52,
-      "time": "2027-01-01 01:13"
-    },
-    {
-      "id": 51138528,
-      "title": "Grok 5",
-      "url": "https://spacexsi.com/news/grok-5",
-      "score": 1046,
-      "by": "jdoliner",
-      "comments": 726,
-      "time": "2026-12-31 20:43"
-    },
-    {
-      "id": 51142878,
-      "title": "The Joy of Kintsugi",
-      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
-      "score": 84,
-      "by": "Curiositry",
-      "comments": 22,
-      "time": "2027-01-01 04:28"
-    },
-    {
-      "id": 51096951,
-      "title": "Show HN: Uncraq \u2013 Put Humpty Dumpty back together with AI in the browser",
-      "url": "https://omalled.com/projects/apps/uncraq/",
-      "score": 25,
-      "by": "omalled",
-      "comments": 2,
-      "time": "2026-12-29 00:28"
-    },
-    {
-      "id": 51100753,
-      "title": "Beating Posits at Their Own Game: Takum Arithmetic",
-      "url": "https://arxiv.org/abs/2404.18603",
-      "score": 8,
-      "by": "g0xA52A2A",
+      "id": 51120632,
+      "title": "Fonts Can Do What?",
+      "url": "https://techiavellian.com/fonts-can-do-what",
+      "score": 4,
+      "by": "Bluestein",
       "comments": 0,
-      "time": "2026-12-29 08:24"
+      "time": "2026-12-30 16:18"
     },
     {
-      "id": 51137603,
-      "title": "Humans will walk on the Moon again before HS2 is finished",
-      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-      "score": 117,
-      "by": "speckx",
-      "comments": 159,
-      "time": "2026-12-31 19:26"
+      "id": 51149801,
+      "title": "Ask HN: Print magazines worth supporting?",
+      "url": "#",
+      "score": 141,
+      "by": "hentrep",
+      "comments": 188,
+      "time": "2027-01-01 18:06"
     },
     {
-      "id": 51124141,
-      "title": "TinyGo on a Macintosh Plus",
-      "url": "https://dave.cheney.net/tinygo-m68k/",
-      "score": 48,
-      "by": "davecheney",
-      "comments": 7,
-      "time": "2026-12-30 20:44"
+      "id": 51153027,
+      "title": "Is there anything left in the dream of cold fusion?",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "score": 106,
+      "by": "bcaulfield",
+      "comments": 152,
+      "time": "2027-01-01 22:25"
     },
     {
-      "id": 51139409,
-      "title": "Ask HN: Good alternatives to Claude?",
+      "id": 51155182,
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "score": 320,
+      "by": "p-s-v",
+      "comments": 177,
+      "time": "2027-01-02 01:59"
+    },
+    {
+      "id": 51148557,
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "score": 312,
+      "by": "ModelForge",
+      "comments": 111,
+      "time": "2027-01-01 16:38"
+    },
+    {
+      "id": 51150413,
+      "title": "Tell HN: Travis CI shutting down by July 2027",
       "url": "#",
       "score": 400,
-      "by": "Michelangelo11",
-      "comments": 254,
-      "time": "2026-12-31 22:05"
+      "by": "smsm42",
+      "comments": 104,
+      "time": "2027-01-01 18:48"
     },
     {
-      "id": 51133521,
-      "title": "Home Assistant, beyond the light switch",
-      "url": "https://dr-knz.net/ha/",
-      "score": 180,
-      "by": "knz42",
-      "comments": 97,
-      "time": "2026-12-31 14:51"
+      "id": 51148809,
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "score": 97,
+      "by": "titusblair",
+      "comments": 14,
+      "time": "2027-01-01 16:58"
     },
     {
-      "id": 51130173,
-      "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
-      "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
-      "score": 60,
-      "by": "thunderbong",
-      "comments": 4,
-      "time": "2026-12-31 08:51"
-    },
-    {
-      "id": 51081370,
-      "title": "1950s television \u2013 6 channels, live streaming",
-      "url": "https://1950stelevision.com/",
-      "score": 51,
-      "by": "ggm",
-      "comments": 16,
-      "time": "2026-12-28 03:33"
-    },
-    {
-      "id": 51129161,
-      "title": "A new generation of futexes",
-      "url": "https://lwn.net/Articles/1102988/",
-      "score": 64,
-      "by": "Georgelemental",
-      "comments": 7,
-      "time": "2026-12-31 05:56"
-    },
-    {
-      "id": 51104900,
-      "title": "Nice Plaintext Formats",
-      "url": "https://aartaka.me/plaintext-formats.html",
-      "score": 144,
-      "by": "zdw",
-      "comments": 75,
-      "time": "2026-12-29 15:18"
-    },
-    {
-      "id": 51134890,
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 915,
-      "by": "saaaaaam",
-      "comments": 613,
-      "time": "2026-12-31 16:22"
-    },
-    {
-      "id": 51140829,
-      "title": "The $25B Eigenvector (2006) [pdf]",
-      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-      "score": 99,
-      "by": "jxmorris12",
-      "comments": 34,
-      "time": "2027-01-01 00:33"
-    },
-    {
-      "id": 51103908,
-      "title": "First year of Paseo, and what's next",
-      "url": "https://paseo.sh/blog/first-year-of-paseo",
-      "score": 40,
-      "by": "boudra",
-      "comments": 31,
-      "time": "2026-12-29 14:07"
+      "id": 51153896,
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "score": 80,
+      "by": "fredric-cover",
+      "comments": 42,
+      "time": "2027-01-01 23:40"
     }
   ]
 }
